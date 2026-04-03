@@ -1,0 +1,501 @@
+respondent_id,age_group,gender,region,industry,product_line,nps_score,satisfaction_rating,ease_of_use_rating,support_rating,would_purchase_again,open_ended_feedback
+R0001,25-34,Non-binary / Prefer not to say,South,Finance,Basic,7,4,3,3,Yes,Okay experience overall. Customer service could be faster.
+R0002,25-34,Male,West,Finance,Standard,7,4,3,3,Yes,Works fine for our needs. A few minor improvements would make it excellent.
+R0003,18-24,Non-binary / Prefer not to say,West,Healthcare,Basic,10,5,4,4,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.
+R0004,25-34,Male,South,Finance,Basic,8,3,4,4,Yes,Average experience — the product is good but onboarding was slow.
+R0005,35-44,Male,Midwest,Finance,Standard,0,1,3,2,No,Too many bugs and technical issues. Very frustrating to use on a daily basis.
+R0006,45-54,Male,South,Finance,Basic,9,4,4,5,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.
+R0007,35-44,Male,Northeast,Retail,Premium,9,5,5,4,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.
+R0008,45-54,Male,Northeast,Finance,Standard,7,4,3,4,Yes,Average experience — the product is good but onboarding was slow.
+R0009,25-34,Female,Northeast,Retail,Basic,5,3,2,1,Yes,The interface is confusing and support documentation is outdated.
+R0010,45-54,Male,South,Finance,Basic,9,4,4,4,Yes,The support team is amazing. Any issue was resolved within the same day.
+R0011,55+,Female,West,Retail,Standard,9,4,5,5,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.
+R0012,55+,Male,Northeast,Healthcare,Standard,7,3,4,4,Yes,Meets basic requirements but lacks some advanced features we expected.
+R0013,25-34,Male,West,Finance,Basic,10,5,5,4,Yes,Product reliability is outstanding. Zero issues after months of use.
+R0014,35-44,Male,West,Healthcare,Premium,9,4,4,5,Yes,The support team is amazing. Any issue was resolved within the same day.
+R0015,45-54,Male,Northeast,Retail,Standard,9,5,5,5,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.
+R0016,45-54,Female,Northeast,Finance,Basic,8,4,3,3,Yes,Okay experience overall. Customer service could be faster.
+R0017,55+,Female,Midwest,Healthcare,Standard,10,5,5,5,Yes,Impressed by how quickly new features are rolled out. Keeps getting better.
+R0018,25-34,Female,South,Retail,Standard,8,3,3,4,Yes,"Generally satisfied, but there are occasional bugs that need attention."
+R0019,18-24,Female,South,Finance,Premium,9,4,4,4,Yes,Brilliant product backed by a genuinely helpful support team.
+R0020,35-44,Female,Midwest,Healthcare,Basic,7,4,4,4,Yes,"Generally satisfied, but there are occasional bugs that need attention."
+R0021,18-24,Female,Midwest,Finance,Premium,7,3,4,4,Yes,Good product overall. The mobile experience needs more work though.
+R0022,25-34,Male,South,Healthcare,Basic,9,4,5,5,Yes,Best product in this category. Exceeded my expectations in every way.
+R0023,25-34,Male,West,Retail,Standard,8,3,4,3,Yes,Reasonable quality for the price. Setup took longer than expected.
+R0024,55+,Female,Northeast,Retail,Standard,7,3,4,3,Yes,Does the job well enough. Not exceptional but not disappointing either.
+R0025,45-54,Female,Midwest,Healthcare,Basic,6,1,2,3,Yes,Customer support is slow and unhelpful. Issues take too long to resolve.
+R0026,35-44,Female,West,Healthcare,Standard,4,1,1,1,Yes,Customer support is slow and unhelpful. Issues take too long to resolve.
+R0027,35-44,Male,Northeast,Healthcare,Premium,7,3,3,4,Yes,"Generally satisfied, but there are occasional bugs that need attention."
+R0028,25-34,Female,South,Finance,Premium,2,2,3,1,No,Multiple unresolved issues over several months. Very poor responsiveness.
+R0029,55+,Male,South,Healthcare,Basic,9,5,5,5,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.
+R0030,18-24,Female,South,Healthcare,Basic,9,5,4,4,Yes,Exceptional service quality. The team went above and beyond every time.
+R0031,55+,Male,Northeast,Finance,Premium,9,4,4,4,Yes,Impressed by how quickly new features are rolled out. Keeps getting better.
+R0032,25-34,Female,South,Healthcare,Premium,9,4,5,4,Yes,Great value for the price. Consistent quality and very easy to use.
+R0033,25-34,Female,South,Finance,Basic,7,3,4,4,Yes,Solid product with room for improvement in reporting and analytics features.
+R0034,45-54,Male,Northeast,Healthcare,Standard,8,4,3,3,Yes,Works fine for our needs. A few minor improvements would make it excellent.
+R0035,45-54,Male,South,Healthcare,Standard,8,4,4,3,Yes,Reasonable quality for the price. Setup took longer than expected.
+R0036,25-34,Female,Midwest,Retail,Basic,7,3,4,4,Yes,"Functional and reliable, though the interface could be more intuitive."
+R0037,25-34,Male,West,Retail,Basic,1,1,2,1,No,Too many bugs and technical issues. Very frustrating to use on a daily basis.
+R0038,35-44,Female,South,Finance,Basic,8,4,3,3,Yes,"Generally satisfied, but there are occasional bugs that need attention."
+R0039,18-24,Female,West,Finance,Standard,6,1,1,1,Yes,Would not recommend. The product lacks key features competitors already offer.
+R0040,25-34,Female,West,Retail,Premium,7,3,4,3,Yes,"Generally satisfied, but there are occasional bugs that need attention."
+R0041,35-44,Male,Northeast,Retail,Standard,10,4,4,5,Yes,"Excellent product quality, highly recommend to anyone looking for reliability."
+R0042,18-24,Male,South,Healthcare,Basic,4,2,2,3,No,Too many bugs and technical issues. Very frustrating to use on a daily basis.
+R0043,35-44,Female,South,Healthcare,Standard,9,4,5,4,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.
+R0044,25-34,Male,South,Finance,Premium,9,5,5,4,Yes,"Excellent product quality, highly recommend to anyone looking for reliability."
+R0045,35-44,Female,Northeast,Finance,Basic,1,1,1,1,No,Very disappointed. The product does not deliver on what was promised.
+R0046,25-34,Non-binary / Prefer not to say,Midwest,Retail,Standard,10,4,5,4,Yes,Exceptional service quality. The team went above and beyond every time.
+R0047,45-54,Female,South,Finance,Basic,10,5,5,5,Yes,Impressed by how quickly new features are rolled out. Keeps getting better.
+R0048,45-54,Male,Northeast,Finance,Basic,9,4,5,5,Yes,Best product in this category. Exceeded my expectations in every way.
+R0049,55+,Non-binary / Prefer not to say,West,Finance,Basic,8,4,4,3,Yes,"Product is decent and does what it needs to, but nothing remarkable."
+R0050,55+,Male,West,Retail,Premium,7,3,4,3,Yes,Does the job well enough. Not exceptional but not disappointing either.
+R0051,25-34,Male,West,Healthcare,Basic,9,4,4,5,Yes,Great value for the price. Consistent quality and very easy to use.
+R0052,35-44,Female,South,Finance,Basic,10,5,5,4,Yes,Product reliability is outstanding. Zero issues after months of use.
+R0053,35-44,Non-binary / Prefer not to say,Northeast,Finance,Premium,4,1,2,2,Yes,Would not recommend. The product lacks key features competitors already offer.
+R0054,45-54,Female,South,Finance,Basic,10,4,5,5,Yes,Exceptional service quality. The team went above and beyond every time.
+R0055,45-54,Female,West,Retail,Standard,9,4,5,5,Yes,Seamless experience throughout. Would recommend to colleagues without hesitation.
+R0056,35-44,Female,South,Finance,Premium,7,3,4,3,Yes,Reasonable quality for the price. Setup took longer than expected.
+R0057,55+,Male,Midwest,Healthcare,Standard,9,5,4,5,Yes,Best product in this category. Exceeded my expectations in every way.
+R0058,18-24,Female,South,Healthcare,Standard,8,3,3,3,Yes,Adequate for current needs but we may explore alternatives as we scale.
+R0059,18-24,Male,West,Finance,Basic,7,3,4,4,Yes,Does the job well enough. Not exceptional but not disappointing either.
+R0060,35-44,Female,Northeast,Finance,Basic,9,4,5,5,Yes,Impressed by how quickly new features are rolled out. Keeps getting better.
+R0061,18-24,Female,South,Finance,Premium,0,2,2,1,Yes,The product crashes frequently and support has not addressed the root cause.
+R0062,55+,Female,Midwest,Retail,Basic,5,3,2,1,No,Not what we expected based on the sales pitch. Feels like bait and switch.
+R0063,35-44,Male,Northeast,Retail,Premium,5,1,2,2,No,Not what we expected based on the sales pitch. Feels like bait and switch.
+R0064,45-54,Male,Northeast,Healthcare,Basic,7,4,3,4,Yes,Works fine for our needs. A few minor improvements would make it excellent.
+R0065,35-44,Female,South,Healthcare,Premium,9,5,4,4,Yes,Consistently delivers on its promises. Very happy with the overall experience.
+R0066,45-54,Female,South,Finance,Basic,5,2,2,1,Yes,The interface is confusing and support documentation is outdated.
+R0067,25-34,Female,Northeast,Healthcare,Basic,9,5,4,5,Yes,Incredibly smooth experience. The product works exactly as advertised.
+R0068,18-24,Female,South,Finance,Basic,8,4,3,3,Yes,Adequate for current needs but we may explore alternatives as we scale.
+R0069,35-44,Female,Northeast,Finance,Standard,2,3,2,1,Yes,Not reliable enough for our business needs. Exploring other options now.
+R0070,35-44,Female,Northeast,Finance,Standard,8,4,4,4,Yes,Works fine for our needs. A few minor improvements would make it excellent.
+R0071,35-44,Female,South,Healthcare,Basic,10,4,5,4,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.
+R0072,35-44,Male,South,Retail,Standard,7,4,4,3,Yes,Works as expected. Would like to see better integration options in the future.
+R0073,25-34,Female,Midwest,Finance,Premium,5,1,2,2,No,The product crashes frequently and support has not addressed the root cause.
+R0074,25-34,Non-binary / Prefer not to say,West,Healthcare,Basic,9,5,4,4,Yes,The support team is amazing. Any issue was resolved within the same day.
+R0075,18-24,Male,Northeast,Finance,Basic,8,3,4,4,Yes,Average experience — the product is good but onboarding was slow.
+R0076,25-34,Female,Northeast,Retail,Basic,9,5,5,4,Yes,The support team is amazing. Any issue was resolved within the same day.
+R0077,18-24,Female,South,Retail,Premium,5,2,3,3,No,Pricing increased with no improvement in product or service quality.
+R0078,45-54,Male,Northeast,Retail,Premium,7,3,4,4,Yes,Works as expected. Would like to see better integration options in the future.
+R0079,55+,Male,Midwest,Retail,Standard,8,3,3,4,Yes,Average experience — the product is good but onboarding was slow.
+R0080,55+,Female,Midwest,Retail,Premium,9,4,4,4,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.
+R0081,18-24,Female,South,Retail,Standard,1,2,3,1,No,Poor communication from the team. We are left waiting on critical updates.
+R0082,55+,Male,Northeast,Retail,Basic,9,4,4,5,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.
+R0083,25-34,Non-binary / Prefer not to say,West,Finance,Standard,10,5,4,4,Yes,Impressed by how quickly new features are rolled out. Keeps getting better.
+R0084,35-44,Male,Midwest,Finance,Premium,6,1,3,2,No,Not reliable enough for our business needs. Exploring other options now.
+R0085,45-54,Female,Northeast,Finance,Basic,6,2,3,1,No,Poor communication from the team. We are left waiting on critical updates.
+R0086,35-44,Male,West,Finance,Basic,9,5,5,5,Yes,Product reliability is outstanding. Zero issues after months of use.
+R0087,25-34,Female,South,Healthcare,Basic,10,4,5,5,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.
+R0088,45-54,Male,West,Finance,Basic,9,5,4,4,Yes,Best product in this category. Exceeded my expectations in every way.
+R0089,18-24,Non-binary / Prefer not to say,Midwest,Finance,Premium,9,4,4,5,Yes,The support team is amazing. Any issue was resolved within the same day.
+R0090,55+,Non-binary / Prefer not to say,South,Finance,Basic,10,5,4,4,Yes,Consistently delivers on its promises. Very happy with the overall experience.
+R0091,45-54,Female,Midwest,Retail,Basic,7,4,4,3,Yes,"Functional and reliable, though the interface could be more intuitive."
+R0092,35-44,Male,Midwest,Healthcare,Basic,10,5,5,4,Yes,Very impressed with the product performance. Highly satisfied overall.
+R0093,18-24,Female,South,Finance,Premium,10,5,4,5,Yes,Incredibly smooth experience. The product works exactly as advertised.
+R0094,25-34,Male,West,Healthcare,Premium,8,3,4,3,Yes,Solid product with room for improvement in reporting and analytics features.
+R0095,18-24,Non-binary / Prefer not to say,Northeast,Retail,Standard,8,3,3,4,Yes,Support is helpful but response times could be improved.
+R0096,55+,Male,South,Retail,Standard,10,4,4,5,Yes,The support team is amazing. Any issue was resolved within the same day.
+R0097,35-44,Female,Midwest,Finance,Standard,10,5,5,5,Yes,Great value for the price. Consistent quality and very easy to use.
+R0098,55+,Male,Midwest,Retail,Premium,8,4,3,3,Yes,"Product is decent and does what it needs to, but nothing remarkable."
+R0099,35-44,Female,Midwest,Healthcare,Standard,7,4,3,4,Yes,Works fine for our needs. A few minor improvements would make it excellent.
+R0100,25-34,Female,Northeast,Retail,Premium,0,1,2,1,Yes,Not reliable enough for our business needs. Exploring other options now.
+R0101,45-54,Female,Midwest,Retail,Standard,9,5,5,4,Yes,Exceptional service quality. The team went above and beyond every time.
+R0102,25-34,Female,West,Retail,Premium,6,2,2,1,Yes,Not what we expected based on the sales pitch. Feels like bait and switch.
+R0103,35-44,Male,West,Retail,Basic,4,1,1,2,No,Very disappointed. The product does not deliver on what was promised.
+R0104,18-24,Male,West,Retail,Basic,3,1,2,1,No,Significant downtime issues have impacted our operations multiple times.
+R0105,35-44,Male,West,Retail,Premium,7,3,4,4,Yes,Support is helpful but response times could be improved.
+R0106,35-44,Male,Midwest,Healthcare,Premium,7,4,3,3,Yes,Reasonable quality for the price. Setup took longer than expected.
+R0107,45-54,Non-binary / Prefer not to say,West,Finance,Premium,8,4,4,3,Yes,"Mostly positive experience, but pricing could be more competitive."
+R0108,55+,Female,Northeast,Finance,Basic,9,5,5,5,Yes,Exceptional service quality. The team went above and beyond every time.
+R0109,55+,Female,Northeast,Finance,Standard,6,2,3,3,No,The product crashes frequently and support has not addressed the root cause.
+R0110,25-34,Male,South,Finance,Premium,1,2,3,1,No,Not reliable enough for our business needs. Exploring other options now.
+R0111,35-44,Female,South,Finance,Premium,8,4,3,3,Yes,Reasonable quality for the price. Setup took longer than expected.
+R0112,35-44,Male,Northeast,Retail,Standard,10,4,5,5,Yes,Incredibly smooth experience. The product works exactly as advertised.
+R0113,45-54,Male,Northeast,Healthcare,Standard,10,5,5,4,Yes,Seamless experience throughout. Would recommend to colleagues without hesitation.
+R0114,35-44,Male,Midwest,Retail,Standard,1,1,3,3,No,Multiple unresolved issues over several months. Very poor responsiveness.
+R0115,35-44,Female,Midwest,Finance,Premium,8,4,3,3,Yes,Average experience — the product is good but onboarding was slow.
+R0116,55+,Male,West,Finance,Basic,9,5,5,5,Yes,Very impressed with the product performance. Highly satisfied overall.
+R0117,35-44,Non-binary / Prefer not to say,South,Healthcare,Standard,8,4,4,4,Yes,"Functional and reliable, though the interface could be more intuitive."
+R0118,25-34,Male,Northeast,Healthcare,Basic,10,5,5,5,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.
+R0119,25-34,Female,Northeast,Healthcare,Premium,9,5,4,4,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.
+R0120,35-44,Female,Northeast,Healthcare,Basic,10,5,5,5,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.
+R0121,25-34,Male,Northeast,Healthcare,Basic,4,1,2,1,No,Product quality is disappointing. Not worth the price we are paying.
+R0122,35-44,Male,Midwest,Finance,Standard,7,4,3,3,Yes,Does the job well enough. Not exceptional but not disappointing either.
+R0123,18-24,Female,South,Healthcare,Premium,9,5,4,4,Yes,Exceptional service quality. The team went above and beyond every time.
+R0124,55+,Male,Midwest,Retail,Premium,10,5,5,4,Yes,"Excellent product quality, highly recommend to anyone looking for reliability."
+R0125,25-34,Male,Midwest,Finance,Standard,10,4,4,5,Yes,Very impressed with the product performance. Highly satisfied overall.
+R0126,25-34,Female,South,Healthcare,Basic,9,4,4,5,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.
+R0127,45-54,Female,South,Finance,Basic,1,3,3,1,No,Poor communication from the team. We are left waiting on critical updates.
+R0128,35-44,Female,Northeast,Healthcare,Standard,4,3,3,2,Yes,Not reliable enough for our business needs. Exploring other options now.
+R0129,18-24,Male,Northeast,Healthcare,Basic,1,1,2,2,Yes,Too many bugs and technical issues. Very frustrating to use on a daily basis.
+R0130,55+,Female,South,Retail,Standard,10,4,4,4,Yes,The support team is amazing. Any issue was resolved within the same day.
+R0131,18-24,Female,South,Retail,Standard,8,4,3,3,Yes,Average experience — the product is good but onboarding was slow.
+R0132,25-34,Male,Midwest,Finance,Standard,8,3,4,3,Yes,Adequate for current needs but we may explore alternatives as we scale.
+R0133,25-34,Non-binary / Prefer not to say,South,Healthcare,Basic,10,4,5,4,Yes,Seamless experience throughout. Would recommend to colleagues without hesitation.
+R0134,25-34,Male,Northeast,Healthcare,Basic,9,5,4,4,Yes,"Excellent product quality, highly recommend to anyone looking for reliability."
+R0135,25-34,Female,Northeast,Finance,Standard,9,5,5,5,Yes,Very impressed with the product performance. Highly satisfied overall.
+R0136,55+,Male,Midwest,Retail,Premium,9,5,5,5,Yes,Very impressed with the product performance. Highly satisfied overall.
+R0137,45-54,Male,Northeast,Finance,Premium,9,5,5,5,Yes,Exceptional service quality. The team went above and beyond every time.
+R0138,35-44,Female,Midwest,Retail,Basic,9,4,5,4,Yes,Brilliant product backed by a genuinely helpful support team.
+R0139,25-34,Male,South,Healthcare,Basic,8,3,3,3,Yes,Does the job well enough. Not exceptional but not disappointing either.
+R0140,35-44,Male,South,Healthcare,Standard,8,3,4,3,Yes,Works as expected. Would like to see better integration options in the future.
+R0141,35-44,Male,Midwest,Healthcare,Basic,1,2,2,3,No,The product crashes frequently and support has not addressed the root cause.
+R0142,55+,Male,West,Healthcare,Standard,7,4,4,4,Yes,"Generally satisfied, but there are occasional bugs that need attention."
+R0143,45-54,Female,South,Finance,Standard,10,5,4,5,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.
+R0144,55+,Female,West,Healthcare,Premium,9,4,5,4,Yes,Product reliability is outstanding. Zero issues after months of use.
+R0145,55+,Male,Northeast,Retail,Standard,6,2,1,1,No,Not reliable enough for our business needs. Exploring other options now.
+R0146,45-54,Male,West,Healthcare,Basic,8,3,3,3,Yes,Does the job well enough. Not exceptional but not disappointing either.
+R0147,25-34,Female,South,Finance,Standard,9,5,5,5,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.
+R0148,55+,Male,West,Finance,Standard,10,4,5,4,Yes,Great value for the price. Consistent quality and very easy to use.
+R0149,35-44,Male,South,Finance,Basic,8,3,3,3,Yes,"Generally satisfied, but there are occasional bugs that need attention."
+R0150,55+,Male,South,Retail,Standard,2,2,2,2,No,Significant downtime issues have impacted our operations multiple times.
+R0151,18-24,Female,South,Healthcare,Basic,8,3,4,4,Yes,Okay experience overall. Customer service could be faster.
+R0152,45-54,Female,South,Retail,Premium,10,5,5,4,Yes,Consistently delivers on its promises. Very happy with the overall experience.
+R0153,25-34,Male,Northeast,Retail,Basic,10,5,5,5,Yes,Consistently delivers on its promises. Very happy with the overall experience.
+R0154,35-44,Female,West,Healthcare,Premium,9,5,5,5,Yes,Consistently delivers on its promises. Very happy with the overall experience.
+R0155,18-24,Female,Northeast,Finance,Premium,10,5,5,5,Yes,Seamless experience throughout. Would recommend to colleagues without hesitation.
+R0156,25-34,Male,South,Finance,Standard,5,2,2,1,No,Not reliable enough for our business needs. Exploring other options now.
+R0157,45-54,Female,Midwest,Healthcare,Basic,10,4,5,5,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.
+R0158,55+,Female,Midwest,Finance,Premium,5,2,2,3,Yes,Too many bugs and technical issues. Very frustrating to use on a daily basis.
+R0159,25-34,Female,South,Finance,Basic,8,3,4,3,Yes,Does the job well enough. Not exceptional but not disappointing either.
+R0160,55+,Female,South,Finance,Premium,0,1,3,1,Yes,Poor communication from the team. We are left waiting on critical updates.
+R0161,45-54,Male,South,Finance,Standard,4,2,3,1,No,Significant downtime issues have impacted our operations multiple times.
+R0162,45-54,Female,West,Finance,Basic,8,4,4,4,Yes,Adequate for current needs but we may explore alternatives as we scale.
+R0163,55+,Female,Northeast,Retail,Premium,7,3,3,4,Yes,Works as expected. Would like to see better integration options in the future.
+R0164,35-44,Female,Midwest,Healthcare,Standard,3,1,3,1,Yes,Poor communication from the team. We are left waiting on critical updates.
+R0165,45-54,Male,Midwest,Finance,Standard,9,4,4,5,Yes,Brilliant product backed by a genuinely helpful support team.
+R0166,55+,Male,Midwest,Retail,Standard,9,5,5,4,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.
+R0167,25-34,Male,Northeast,Healthcare,Standard,7,3,3,3,Yes,Solid product with room for improvement in reporting and analytics features.
+R0168,35-44,Female,Midwest,Finance,Standard,3,2,2,1,No,The interface is confusing and support documentation is outdated.
+R0169,18-24,Female,Northeast,Retail,Basic,9,4,5,5,Yes,Product reliability is outstanding. Zero issues after months of use.
+R0170,35-44,Male,West,Finance,Standard,7,4,4,4,Yes,Average experience — the product is good but onboarding was slow.
+R0171,18-24,Female,Northeast,Retail,Basic,8,4,4,3,Yes,Meets basic requirements but lacks some advanced features we expected.
+R0172,25-34,Male,South,Finance,Basic,6,1,2,3,No,Not reliable enough for our business needs. Exploring other options now.
+R0173,45-54,Male,South,Finance,Standard,9,4,5,5,Yes,Great value for the price. Consistent quality and very easy to use.
+R0174,35-44,Male,Northeast,Retail,Premium,9,5,5,5,Yes,Consistently delivers on its promises. Very happy with the overall experience.
+R0175,25-34,Male,South,Finance,Basic,4,1,2,1,No,Not reliable enough for our business needs. Exploring other options now.
+R0176,25-34,Female,South,Healthcare,Basic,9,4,5,4,Yes,Great value for the price. Consistent quality and very easy to use.
+R0177,25-34,Female,Northeast,Healthcare,Premium,0,3,2,1,Yes,Would not recommend. The product lacks key features competitors already offer.
+R0178,25-34,Female,Northeast,Healthcare,Basic,10,4,4,4,Yes,Brilliant product backed by a genuinely helpful support team.
+R0179,45-54,Female,West,Finance,Standard,8,4,3,3,Yes,Adequate for current needs but we may explore alternatives as we scale.
+R0180,25-34,Male,West,Healthcare,Basic,6,2,2,1,No,Customer support is slow and unhelpful. Issues take too long to resolve.
+R0181,25-34,Male,Northeast,Finance,Standard,9,5,5,5,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.
+R0182,55+,Female,Midwest,Healthcare,Standard,0,2,1,3,No,The interface is confusing and support documentation is outdated.
+R0183,35-44,Male,South,Finance,Standard,8,4,4,3,Yes,Works fine for our needs. A few minor improvements would make it excellent.
+R0184,35-44,Male,West,Retail,Basic,8,3,4,4,Yes,"Functional and reliable, though the interface could be more intuitive."
+R0185,55+,Female,West,Retail,Standard,3,1,3,2,No,Customer support is slow and unhelpful. Issues take too long to resolve.
+R0186,18-24,Male,South,Finance,Basic,9,5,5,4,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.
+R0187,25-34,Female,West,Finance,Basic,10,4,5,5,Yes,Incredibly smooth experience. The product works exactly as advertised.
+R0188,25-34,Male,West,Healthcare,Standard,8,3,4,4,Yes,Works fine for our needs. A few minor improvements would make it excellent.
+R0189,25-34,Female,South,Retail,Basic,5,2,1,2,No,Poor communication from the team. We are left waiting on critical updates.
+R0190,18-24,Male,West,Retail,Standard,7,4,3,4,Yes,"Functional and reliable, though the interface could be more intuitive."
+R0191,35-44,Female,Northeast,Retail,Standard,8,3,4,3,Yes,Meets basic requirements but lacks some advanced features we expected.
+R0192,25-34,Female,Northeast,Healthcare,Premium,6,1,2,1,Yes,Not what we expected based on the sales pitch. Feels like bait and switch.
+R0193,18-24,Female,Northeast,Finance,Basic,9,5,4,4,Yes,Consistently delivers on its promises. Very happy with the overall experience.
+R0194,25-34,Female,Midwest,Finance,Standard,3,3,2,1,No,Not what we expected based on the sales pitch. Feels like bait and switch.
+R0195,45-54,Female,South,Healthcare,Basic,10,4,5,4,Yes,Best product in this category. Exceeded my expectations in every way.
+R0196,25-34,Female,Northeast,Finance,Standard,7,3,4,3,Yes,Okay experience overall. Customer service could be faster.
+R0197,25-34,Female,Northeast,Healthcare,Premium,9,5,5,4,Yes,Best product in this category. Exceeded my expectations in every way.
+R0198,35-44,Female,Midwest,Healthcare,Premium,9,5,5,4,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.
+R0199,45-54,Female,Midwest,Finance,Standard,10,5,5,4,Yes,Very impressed with the product performance. Highly satisfied overall.
+R0200,18-24,Female,Northeast,Retail,Standard,7,4,4,4,Yes,"Product is decent and does what it needs to, but nothing remarkable."
+R0201,25-34,Female,West,Retail,Premium,10,5,5,4,Yes,Very impressed with the product performance. Highly satisfied overall.
+R0202,35-44,Female,West,Healthcare,Standard,8,3,3,3,Yes,Solid product with room for improvement in reporting and analytics features.
+R0203,25-34,Non-binary / Prefer not to say,West,Healthcare,Standard,9,5,5,5,Yes,The support team is amazing. Any issue was resolved within the same day.
+R0204,55+,Male,South,Retail,Basic,6,2,3,3,Yes,Not what we expected based on the sales pitch. Feels like bait and switch.
+R0205,45-54,Male,West,Retail,Premium,7,4,4,3,Yes,Support is helpful but response times could be improved.
+R0206,35-44,Female,West,Healthcare,Premium,10,5,5,4,Yes,Incredibly smooth experience. The product works exactly as advertised.
+R0207,18-24,Female,Northeast,Healthcare,Basic,8,4,3,4,Yes,Adequate for current needs but we may explore alternatives as we scale.
+R0208,45-54,Male,South,Healthcare,Standard,7,3,3,3,Yes,Works fine for our needs. A few minor improvements would make it excellent.
+R0209,35-44,Female,Midwest,Finance,Premium,8,3,4,3,Yes,Solid product with room for improvement in reporting and analytics features.
+R0210,35-44,Male,Northeast,Retail,Basic,6,2,1,3,No,Significant downtime issues have impacted our operations multiple times.
+R0211,55+,Female,West,Retail,Premium,8,3,4,4,Yes,Average experience — the product is good but onboarding was slow.
+R0212,25-34,Female,Midwest,Finance,Standard,10,5,4,4,Yes,Product reliability is outstanding. Zero issues after months of use.
+R0213,55+,Non-binary / Prefer not to say,South,Finance,Standard,7,4,4,3,Yes,Works fine for our needs. A few minor improvements would make it excellent.
+R0214,45-54,Male,Northeast,Finance,Basic,3,2,1,2,Yes,Too many bugs and technical issues. Very frustrating to use on a daily basis.
+R0215,25-34,Male,Northeast,Healthcare,Premium,9,5,5,4,Yes,Best product in this category. Exceeded my expectations in every way.
+R0216,35-44,Male,South,Healthcare,Premium,5,1,2,1,Yes,Multiple unresolved issues over several months. Very poor responsiveness.
+R0217,45-54,Male,Midwest,Retail,Premium,8,4,4,3,Yes,Okay experience overall. Customer service could be faster.
+R0218,35-44,Female,Northeast,Retail,Basic,9,5,5,4,Yes,Impressed by how quickly new features are rolled out. Keeps getting better.
+R0219,55+,Female,South,Finance,Basic,9,5,4,4,Yes,Great value for the price. Consistent quality and very easy to use.
+R0220,25-34,Male,Northeast,Retail,Standard,8,4,4,3,Yes,Support is helpful but response times could be improved.
+R0221,18-24,Non-binary / Prefer not to say,West,Retail,Premium,10,4,5,5,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.
+R0222,25-34,Male,South,Finance,Basic,10,5,5,5,Yes,"Excellent product quality, highly recommend to anyone looking for reliability."
+R0223,45-54,Male,Northeast,Finance,Standard,10,4,4,4,Yes,Great value for the price. Consistent quality and very easy to use.
+R0224,35-44,Male,West,Healthcare,Basic,2,2,2,2,Yes,Product quality is disappointing. Not worth the price we are paying.
+R0225,55+,Non-binary / Prefer not to say,West,Retail,Standard,8,3,3,3,Yes,Does the job well enough. Not exceptional but not disappointing either.
+R0226,35-44,Male,Midwest,Finance,Basic,8,3,4,4,Yes,"Product is decent and does what it needs to, but nothing remarkable."
+R0227,45-54,Female,Northeast,Healthcare,Standard,8,3,4,4,Yes,Support is helpful but response times could be improved.
+R0228,18-24,Female,South,Finance,Standard,8,4,3,3,Yes,"Product is decent and does what it needs to, but nothing remarkable."
+R0229,45-54,Male,South,Finance,Basic,2,3,3,2,Yes,Very disappointed. The product does not deliver on what was promised.
+R0230,55+,Female,South,Retail,Premium,3,2,3,1,No,Significant downtime issues have impacted our operations multiple times.
+R0231,45-54,Female,South,Finance,Standard,9,4,5,4,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.
+R0232,45-54,Male,West,Retail,Basic,7,3,4,3,Yes,"Mostly positive experience, but pricing could be more competitive."
+R0233,45-54,Male,Midwest,Retail,Basic,2,1,1,1,No,Not satisfied with the overall experience. Expected much better for the cost.
+R0234,45-54,Female,South,Healthcare,Basic,9,4,4,5,Yes,Very impressed with the product performance. Highly satisfied overall.
+R0235,35-44,Non-binary / Prefer not to say,South,Healthcare,Standard,8,4,4,3,Yes,Okay experience overall. Customer service could be faster.
+R0236,35-44,Female,Northeast,Retail,Standard,8,4,4,3,Yes,Good product overall. The mobile experience needs more work though.
+R0237,55+,Male,South,Retail,Basic,9,5,5,4,Yes,Great value for the price. Consistent quality and very easy to use.
+R0238,55+,Female,Northeast,Healthcare,Standard,7,3,4,3,Yes,Works fine for our needs. A few minor improvements would make it excellent.
+R0239,18-24,Female,Midwest,Finance,Basic,7,4,4,4,Yes,Does the job well enough. Not exceptional but not disappointing either.
+R0240,55+,Non-binary / Prefer not to say,West,Retail,Basic,0,2,2,2,No,Pricing increased with no improvement in product or service quality.
+R0241,45-54,Male,Northeast,Healthcare,Standard,9,5,4,5,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.
+R0242,45-54,Female,Midwest,Healthcare,Premium,9,4,4,5,Yes,Very impressed with the product performance. Highly satisfied overall.
+R0243,35-44,Male,Northeast,Retail,Standard,7,4,4,3,Yes,Support is helpful but response times could be improved.
+R0244,25-34,Male,South,Finance,Basic,9,5,4,5,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.
+R0245,55+,Male,Midwest,Retail,Standard,10,5,5,5,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.
+R0246,35-44,Male,Midwest,Retail,Standard,2,2,1,1,No,Terrible onboarding experience. We were left with very little guidance.
+R0247,55+,Male,Northeast,Healthcare,Standard,5,1,1,2,No,The interface is confusing and support documentation is outdated.
+R0248,25-34,Female,South,Retail,Basic,2,3,1,3,No,Product quality is disappointing. Not worth the price we are paying.
+R0249,55+,Female,West,Retail,Premium,9,4,5,5,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.
+R0250,35-44,Male,Northeast,Retail,Standard,9,4,4,5,Yes,Consistently delivers on its promises. Very happy with the overall experience.
+R0251,45-54,Female,Northeast,Healthcare,Standard,6,3,1,2,No,Not reliable enough for our business needs. Exploring other options now.
+R0252,35-44,Male,South,Healthcare,Standard,9,4,5,4,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.
+R0253,25-34,Female,Midwest,Finance,Basic,8,4,4,4,Yes,Meets basic requirements but lacks some advanced features we expected.
+R0254,18-24,Male,South,Finance,Basic,4,2,2,1,No,Not what we expected based on the sales pitch. Feels like bait and switch.
+R0255,45-54,Female,West,Healthcare,Standard,3,2,3,3,No,Not what we expected based on the sales pitch. Feels like bait and switch.
+R0256,18-24,Male,West,Healthcare,Standard,10,5,4,4,Yes,Brilliant product backed by a genuinely helpful support team.
+R0257,35-44,Female,South,Healthcare,Standard,8,3,4,3,Yes,Reasonable quality for the price. Setup took longer than expected.
+R0258,35-44,Male,Midwest,Healthcare,Basic,9,5,4,5,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.
+R0259,25-34,Male,South,Finance,Premium,4,2,2,3,Yes,Would not recommend. The product lacks key features competitors already offer.
+R0260,25-34,Male,Northeast,Finance,Standard,10,5,4,5,Yes,"Excellent product quality, highly recommend to anyone looking for reliability."
+R0261,18-24,Female,Northeast,Finance,Standard,9,4,5,4,Yes,Incredibly smooth experience. The product works exactly as advertised.
+R0262,55+,Female,West,Healthcare,Premium,9,4,5,5,Yes,Brilliant product backed by a genuinely helpful support team.
+R0263,18-24,Female,South,Retail,Standard,9,5,5,4,Yes,Brilliant product backed by a genuinely helpful support team.
+R0264,35-44,Female,South,Healthcare,Basic,8,3,3,3,Yes,Average experience — the product is good but onboarding was slow.
+R0265,25-34,Male,West,Healthcare,Premium,9,5,5,5,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.
+R0266,25-34,Male,West,Finance,Standard,3,2,1,1,No,Very disappointed. The product does not deliver on what was promised.
+R0267,35-44,Female,Northeast,Retail,Premium,8,3,3,3,Yes,Solid product with room for improvement in reporting and analytics features.
+R0268,35-44,Male,South,Healthcare,Basic,7,3,4,3,Yes,"Product is decent and does what it needs to, but nothing remarkable."
+R0269,25-34,Female,West,Finance,Premium,7,4,3,4,Yes,Works as expected. Would like to see better integration options in the future.
+R0270,35-44,Male,Midwest,Retail,Basic,9,4,5,4,Yes,The support team is amazing. Any issue was resolved within the same day.
+R0271,55+,Female,Midwest,Finance,Standard,0,2,2,2,Yes,The product crashes frequently and support has not addressed the root cause.
+R0272,55+,Female,Midwest,Healthcare,Standard,5,1,1,2,No,Product quality is disappointing. Not worth the price we are paying.
+R0273,55+,Male,South,Finance,Premium,9,4,5,5,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.
+R0274,25-34,Female,West,Healthcare,Basic,7,3,3,4,Yes,Good product overall. The mobile experience needs more work though.
+R0275,55+,Male,West,Finance,Basic,0,2,2,1,No,Would not recommend. The product lacks key features competitors already offer.
+R0276,55+,Male,South,Finance,Standard,9,5,5,5,Yes,Great value for the price. Consistent quality and very easy to use.
+R0277,25-34,Male,West,Healthcare,Standard,9,5,5,4,Yes,Consistently delivers on its promises. Very happy with the overall experience.
+R0278,25-34,Female,Northeast,Retail,Standard,8,3,4,3,Yes,Adequate for current needs but we may explore alternatives as we scale.
+R0279,25-34,Male,Northeast,Finance,Standard,10,5,5,4,Yes,Very impressed with the product performance. Highly satisfied overall.
+R0280,45-54,Male,Northeast,Finance,Standard,8,4,3,4,Yes,Support is helpful but response times could be improved.
+R0281,25-34,Male,Northeast,Retail,Standard,10,4,5,5,Yes,Incredibly smooth experience. The product works exactly as advertised.
+R0282,35-44,Female,West,Finance,Premium,9,5,5,5,Yes,Exceptional service quality. The team went above and beyond every time.
+R0283,25-34,Male,Midwest,Healthcare,Standard,7,4,4,3,Yes,"Product is decent and does what it needs to, but nothing remarkable."
+R0284,55+,Male,Northeast,Finance,Premium,8,4,4,4,Yes,Good product overall. The mobile experience needs more work though.
+R0285,25-34,Female,Northeast,Healthcare,Premium,1,2,2,1,Yes,Too many bugs and technical issues. Very frustrating to use on a daily basis.
+R0286,55+,Male,West,Finance,Premium,6,1,2,1,No,Not what we expected based on the sales pitch. Feels like bait and switch.
+R0287,35-44,Female,South,Finance,Basic,8,4,4,3,Yes,Solid product with room for improvement in reporting and analytics features.
+R0288,18-24,Male,South,Healthcare,Standard,10,5,5,5,Yes,Brilliant product backed by a genuinely helpful support team.
+R0289,55+,Male,South,Finance,Premium,9,5,5,5,Yes,Incredibly smooth experience. The product works exactly as advertised.
+R0290,25-34,Female,West,Retail,Standard,7,3,3,4,Yes,Okay experience overall. Customer service could be faster.
+R0291,35-44,Female,West,Finance,Basic,8,3,4,3,Yes,"Mostly positive experience, but pricing could be more competitive."
+R0292,55+,Female,South,Healthcare,Standard,8,4,3,3,Yes,Okay experience overall. Customer service could be faster.
+R0293,25-34,Female,Northeast,Finance,Premium,6,1,3,1,No,The interface is confusing and support documentation is outdated.
+R0294,18-24,Non-binary / Prefer not to say,Midwest,Retail,Premium,9,5,5,5,Yes,Impressed by how quickly new features are rolled out. Keeps getting better.
+R0295,35-44,Female,West,Finance,Standard,9,4,5,4,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.
+R0296,45-54,Female,South,Retail,Standard,2,1,3,1,No,Pricing increased with no improvement in product or service quality.
+R0297,45-54,Male,South,Healthcare,Standard,8,3,4,3,Yes,Works fine for our needs. A few minor improvements would make it excellent.
+R0298,25-34,Male,South,Finance,Standard,10,5,5,5,Yes,Consistently delivers on its promises. Very happy with the overall experience.
+R0299,25-34,Male,Northeast,Healthcare,Standard,7,4,4,3,Yes,"Generally satisfied, but there are occasional bugs that need attention."
+R0300,45-54,Female,Midwest,Finance,Premium,8,3,4,4,Yes,Solid product with room for improvement in reporting and analytics features.
+R0301,35-44,Female,Northeast,Healthcare,Standard,9,5,5,4,Yes,Consistently delivers on its promises. Very happy with the overall experience.
+R0302,25-34,Female,South,Finance,Premium,9,5,4,4,Yes,Incredibly smooth experience. The product works exactly as advertised.
+R0303,45-54,Female,West,Healthcare,Basic,3,2,2,1,No,Not satisfied with the overall experience. Expected much better for the cost.
+R0304,18-24,Female,West,Healthcare,Premium,8,3,4,3,Yes,Solid product with room for improvement in reporting and analytics features.
+R0305,18-24,Female,Midwest,Healthcare,Standard,7,3,3,4,Yes,Solid product with room for improvement in reporting and analytics features.
+R0306,25-34,Male,Midwest,Retail,Standard,8,3,3,3,Yes,"Product is decent and does what it needs to, but nothing remarkable."
+R0307,25-34,Female,South,Healthcare,Standard,4,1,3,1,No,Would not recommend. The product lacks key features competitors already offer.
+R0308,25-34,Male,South,Healthcare,Standard,8,4,4,3,Yes,Good product overall. The mobile experience needs more work though.
+R0309,45-54,Male,South,Healthcare,Premium,5,2,3,1,Yes,Too many bugs and technical issues. Very frustrating to use on a daily basis.
+R0310,35-44,Female,South,Healthcare,Standard,8,4,3,3,Yes,Solid product with room for improvement in reporting and analytics features.
+R0311,55+,Female,West,Retail,Basic,9,5,5,4,Yes,Brilliant product backed by a genuinely helpful support team.
+R0312,25-34,Female,Midwest,Retail,Premium,10,4,5,4,Yes,Very impressed with the product performance. Highly satisfied overall.
+R0313,25-34,Male,West,Healthcare,Premium,10,4,4,4,Yes,"Excellent product quality, highly recommend to anyone looking for reliability."
+R0314,35-44,Female,Northeast,Finance,Standard,10,5,5,4,Yes,Consistently delivers on its promises. Very happy with the overall experience.
+R0315,35-44,Male,South,Retail,Basic,5,3,2,1,No,Poor communication from the team. We are left waiting on critical updates.
+R0316,18-24,Male,South,Finance,Standard,6,2,2,3,Yes,Customer support is slow and unhelpful. Issues take too long to resolve.
+R0317,25-34,Male,South,Finance,Premium,6,2,2,1,No,Product quality is disappointing. Not worth the price we are paying.
+R0318,25-34,Female,Midwest,Finance,Standard,10,5,5,5,Yes,Great value for the price. Consistent quality and very easy to use.
+R0319,45-54,Non-binary / Prefer not to say,Northeast,Healthcare,Premium,7,4,3,3,Yes,"Mostly positive experience, but pricing could be more competitive."
+R0320,35-44,Male,Northeast,Healthcare,Premium,10,5,4,5,Yes,"Excellent product quality, highly recommend to anyone looking for reliability."
+R0321,25-34,Male,Northeast,Finance,Basic,7,4,4,3,Yes,Works fine for our needs. A few minor improvements would make it excellent.
+R0322,35-44,Male,West,Healthcare,Standard,10,5,5,4,Yes,Best product in this category. Exceeded my expectations in every way.
+R0323,55+,Female,South,Healthcare,Standard,5,2,2,2,No,Not satisfied with the overall experience. Expected much better for the cost.
+R0324,45-54,Non-binary / Prefer not to say,South,Finance,Premium,8,3,3,3,Yes,Okay experience overall. Customer service could be faster.
+R0325,35-44,Male,South,Retail,Basic,8,4,3,4,Yes,Adequate for current needs but we may explore alternatives as we scale.
+R0326,45-54,Male,South,Healthcare,Standard,8,4,3,3,Yes,Solid product with room for improvement in reporting and analytics features.
+R0327,45-54,Male,South,Retail,Premium,8,4,4,4,Yes,Does the job well enough. Not exceptional but not disappointing either.
+R0328,25-34,Male,Northeast,Retail,Premium,8,4,3,3,Yes,"Functional and reliable, though the interface could be more intuitive."
+R0329,35-44,Female,South,Finance,Basic,8,4,4,4,Yes,Works as expected. Would like to see better integration options in the future.
+R0330,45-54,Male,West,Retail,Standard,10,5,5,4,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.
+R0331,18-24,Male,Midwest,Finance,Basic,10,4,5,5,Yes,Best product in this category. Exceeded my expectations in every way.
+R0332,55+,Female,Midwest,Finance,Standard,3,1,1,1,Yes,Poor communication from the team. We are left waiting on critical updates.
+R0333,35-44,Female,West,Finance,Premium,9,5,5,4,Yes,The support team is amazing. Any issue was resolved within the same day.
+R0334,45-54,Male,West,Healthcare,Premium,8,3,4,3,Yes,Does the job well enough. Not exceptional but not disappointing either.
+R0335,25-34,Female,West,Retail,Premium,9,5,5,5,Yes,Incredibly smooth experience. The product works exactly as advertised.
+R0336,25-34,Male,Midwest,Healthcare,Standard,6,3,2,2,No,Not reliable enough for our business needs. Exploring other options now.
+R0337,25-34,Non-binary / Prefer not to say,South,Retail,Basic,7,4,4,3,Yes,Meets basic requirements but lacks some advanced features we expected.
+R0338,55+,Female,South,Finance,Premium,4,2,2,3,No,Poor communication from the team. We are left waiting on critical updates.
+R0339,25-34,Female,Midwest,Healthcare,Standard,9,5,4,5,Yes,Impressed by how quickly new features are rolled out. Keeps getting better.
+R0340,18-24,Male,Northeast,Retail,Standard,5,1,2,1,No,Multiple unresolved issues over several months. Very poor responsiveness.
+R0341,55+,Male,Midwest,Finance,Standard,10,5,5,5,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.
+R0342,18-24,Female,Northeast,Finance,Standard,10,5,5,5,Yes,Best product in this category. Exceeded my expectations in every way.
+R0343,25-34,Male,West,Finance,Basic,10,4,4,4,Yes,Product reliability is outstanding. Zero issues after months of use.
+R0344,55+,Male,South,Retail,Basic,3,1,1,1,No,The product crashes frequently and support has not addressed the root cause.
+R0345,25-34,Male,Midwest,Healthcare,Standard,7,3,3,4,Yes,Adequate for current needs but we may explore alternatives as we scale.
+R0346,18-24,Female,West,Retail,Standard,10,5,5,4,Yes,Brilliant product backed by a genuinely helpful support team.
+R0347,25-34,Female,South,Finance,Basic,5,2,1,1,No,Pricing increased with no improvement in product or service quality.
+R0348,55+,Male,Northeast,Finance,Standard,7,3,4,3,Yes,Adequate for current needs but we may explore alternatives as we scale.
+R0349,45-54,Female,South,Healthcare,Standard,5,2,2,2,Yes,Product quality is disappointing. Not worth the price we are paying.
+R0350,35-44,Male,Midwest,Retail,Basic,10,4,5,5,Yes,Very impressed with the product performance. Highly satisfied overall.
+R0351,35-44,Male,Northeast,Healthcare,Premium,6,3,3,1,No,Terrible onboarding experience. We were left with very little guidance.
+R0352,45-54,Non-binary / Prefer not to say,South,Healthcare,Standard,9,5,4,5,Yes,Product reliability is outstanding. Zero issues after months of use.
+R0353,35-44,Female,Northeast,Finance,Basic,9,4,5,5,Yes,Brilliant product backed by a genuinely helpful support team.
+R0354,25-34,Female,South,Finance,Standard,9,4,5,5,Yes,Consistently delivers on its promises. Very happy with the overall experience.
+R0355,35-44,Female,West,Retail,Premium,8,3,4,4,Yes,Works fine for our needs. A few minor improvements would make it excellent.
+R0356,25-34,Female,Midwest,Healthcare,Premium,9,5,5,4,Yes,"Excellent product quality, highly recommend to anyone looking for reliability."
+R0357,18-24,Female,Midwest,Finance,Standard,9,5,5,5,Yes,Great value for the price. Consistent quality and very easy to use.
+R0358,55+,Female,South,Healthcare,Standard,7,4,4,3,Yes,"Mostly positive experience, but pricing could be more competitive."
+R0359,25-34,Female,South,Finance,Basic,9,5,5,4,Yes,The support team is amazing. Any issue was resolved within the same day.
+R0360,18-24,Female,Northeast,Healthcare,Basic,8,3,4,3,Yes,"Functional and reliable, though the interface could be more intuitive."
+R0361,55+,Female,Midwest,Healthcare,Standard,7,3,4,3,Yes,"Generally satisfied, but there are occasional bugs that need attention."
+R0362,45-54,Female,Northeast,Healthcare,Basic,8,4,4,4,Yes,Adequate for current needs but we may explore alternatives as we scale.
+R0363,45-54,Female,Midwest,Healthcare,Basic,7,3,4,4,Yes,Reasonable quality for the price. Setup took longer than expected.
+R0364,55+,Male,South,Finance,Standard,6,2,2,1,Yes,Product quality is disappointing. Not worth the price we are paying.
+R0365,25-34,Male,South,Retail,Standard,6,1,2,1,No,Significant downtime issues have impacted our operations multiple times.
+R0366,35-44,Male,West,Retail,Basic,7,3,4,4,Yes,"Generally satisfied, but there are occasional bugs that need attention."
+R0367,55+,Female,South,Retail,Premium,10,5,4,5,Yes,Best product in this category. Exceeded my expectations in every way.
+R0368,35-44,Male,Midwest,Retail,Basic,8,3,4,3,Yes,Works as expected. Would like to see better integration options in the future.
+R0369,25-34,Male,Midwest,Finance,Premium,0,2,2,1,No,Not reliable enough for our business needs. Exploring other options now.
+R0370,25-34,Male,Northeast,Retail,Standard,10,5,5,4,Yes,Seamless experience throughout. Would recommend to colleagues without hesitation.
+R0371,25-34,Female,West,Retail,Premium,1,2,1,2,No,Too many bugs and technical issues. Very frustrating to use on a daily basis.
+R0372,25-34,Female,Midwest,Retail,Premium,5,2,3,3,No,Very disappointed. The product does not deliver on what was promised.
+R0373,45-54,Female,Northeast,Finance,Premium,10,4,5,5,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.
+R0374,55+,Male,Northeast,Healthcare,Premium,10,5,5,4,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.
+R0375,45-54,Male,South,Retail,Premium,0,1,2,3,No,Pricing increased with no improvement in product or service quality.
+R0376,35-44,Female,South,Healthcare,Standard,9,4,5,5,Yes,Best product in this category. Exceeded my expectations in every way.
+R0377,45-54,Female,South,Retail,Basic,9,4,5,5,Yes,Exceptional service quality. The team went above and beyond every time.
+R0378,35-44,Male,Northeast,Finance,Premium,0,1,2,1,Yes,Not reliable enough for our business needs. Exploring other options now.
+R0379,18-24,Male,West,Healthcare,Standard,10,4,4,4,Yes,The support team is amazing. Any issue was resolved within the same day.
+R0380,45-54,Female,Northeast,Finance,Premium,7,3,3,4,Yes,Average experience — the product is good but onboarding was slow.
+R0381,35-44,Male,South,Healthcare,Premium,10,5,5,5,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.
+R0382,25-34,Non-binary / Prefer not to say,Midwest,Healthcare,Basic,9,5,4,5,Yes,Great value for the price. Consistent quality and very easy to use.
+R0383,25-34,Female,West,Finance,Standard,10,5,5,4,Yes,Product reliability is outstanding. Zero issues after months of use.
+R0384,45-54,Female,South,Finance,Standard,8,3,4,4,Yes,Works as expected. Would like to see better integration options in the future.
+R0385,45-54,Male,South,Finance,Premium,10,5,5,5,Yes,The support team is amazing. Any issue was resolved within the same day.
+R0386,18-24,Female,South,Finance,Basic,10,4,5,5,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.
+R0387,35-44,Female,South,Finance,Standard,4,1,3,1,No,Very disappointed. The product does not deliver on what was promised.
+R0388,45-54,Male,West,Finance,Basic,7,4,3,3,Yes,Meets basic requirements but lacks some advanced features we expected.
+R0389,18-24,Male,West,Finance,Premium,9,5,5,4,Yes,Seamless experience throughout. Would recommend to colleagues without hesitation.
+R0390,35-44,Male,Northeast,Healthcare,Standard,7,3,4,3,Yes,Works as expected. Would like to see better integration options in the future.
+R0391,18-24,Male,South,Retail,Premium,7,3,3,4,Yes,"Mostly positive experience, but pricing could be more competitive."
+R0392,55+,Female,Midwest,Finance,Premium,7,4,3,3,Yes,Average experience — the product is good but onboarding was slow.
+R0393,18-24,Male,West,Finance,Standard,0,1,2,1,No,Would not recommend. The product lacks key features competitors already offer.
+R0394,35-44,Male,Midwest,Healthcare,Basic,10,4,5,4,Yes,Seamless experience throughout. Would recommend to colleagues without hesitation.
+R0395,18-24,Female,Midwest,Finance,Basic,9,5,5,5,Yes,Great value for the price. Consistent quality and very easy to use.
+R0396,55+,Male,Midwest,Retail,Premium,10,5,5,4,Yes,Brilliant product backed by a genuinely helpful support team.
+R0397,25-34,Female,Midwest,Finance,Basic,6,2,2,2,No,Very disappointed. The product does not deliver on what was promised.
+R0398,18-24,Female,South,Finance,Premium,9,4,4,5,Yes,Seamless experience throughout. Would recommend to colleagues without hesitation.
+R0399,45-54,Male,South,Healthcare,Premium,5,2,2,1,No,Not satisfied with the overall experience. Expected much better for the cost.
+R0400,35-44,Non-binary / Prefer not to say,Northeast,Healthcare,Basic,9,5,5,5,Yes,Great value for the price. Consistent quality and very easy to use.
+R0401,25-34,Male,West,Healthcare,Basic,6,2,3,1,No,Too many bugs and technical issues. Very frustrating to use on a daily basis.
+R0402,45-54,Male,West,Healthcare,Standard,10,5,4,4,Yes,Seamless experience throughout. Would recommend to colleagues without hesitation.
+R0403,18-24,Male,West,Healthcare,Standard,9,4,4,5,Yes,Best product in this category. Exceeded my expectations in every way.
+R0404,35-44,Male,West,Healthcare,Standard,3,1,2,1,No,Pricing increased with no improvement in product or service quality.
+R0405,55+,Female,West,Healthcare,Standard,7,4,4,3,Yes,"Product is decent and does what it needs to, but nothing remarkable."
+R0406,25-34,Female,West,Healthcare,Standard,10,5,4,4,Yes,Seamless experience throughout. Would recommend to colleagues without hesitation.
+R0407,25-34,Female,Midwest,Retail,Standard,8,3,4,4,Yes,Works as expected. Would like to see better integration options in the future.
+R0408,25-34,Male,Northeast,Healthcare,Basic,7,3,3,4,Yes,Okay experience overall. Customer service could be faster.
+R0409,45-54,Female,South,Healthcare,Premium,10,5,5,5,Yes,Great value for the price. Consistent quality and very easy to use.
+R0410,45-54,Male,South,Finance,Basic,1,2,3,3,No,Multiple unresolved issues over several months. Very poor responsiveness.
+R0411,35-44,Female,Northeast,Retail,Premium,9,4,4,5,Yes,The support team is amazing. Any issue was resolved within the same day.
+R0412,45-54,Female,Midwest,Finance,Standard,10,4,5,4,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.
+R0413,18-24,Female,West,Finance,Basic,10,5,5,5,Yes,Exceptional service quality. The team went above and beyond every time.
+R0414,45-54,Male,Midwest,Healthcare,Standard,1,3,1,1,No,Would not recommend. The product lacks key features competitors already offer.
+R0415,45-54,Female,Northeast,Retail,Premium,6,2,1,1,No,Would not recommend. The product lacks key features competitors already offer.
+R0416,55+,Male,Midwest,Retail,Premium,7,3,4,3,Yes,Meets basic requirements but lacks some advanced features we expected.
+R0417,18-24,Male,Midwest,Retail,Standard,8,3,4,3,Yes,Solid product with room for improvement in reporting and analytics features.
+R0418,35-44,Male,South,Retail,Standard,10,5,5,5,Yes,Brilliant product backed by a genuinely helpful support team.
+R0419,45-54,Non-binary / Prefer not to say,Northeast,Finance,Basic,7,4,3,3,Yes,Support is helpful but response times could be improved.
+R0420,45-54,Female,South,Retail,Standard,9,5,5,5,Yes,Brilliant product backed by a genuinely helpful support team.
+R0421,55+,Female,Northeast,Finance,Premium,9,5,5,4,Yes,Incredibly smooth experience. The product works exactly as advertised.
+R0422,25-34,Female,West,Healthcare,Premium,8,4,3,4,Yes,Solid product with room for improvement in reporting and analytics features.
+R0423,25-34,Male,Northeast,Retail,Standard,7,4,3,4,Yes,Works fine for our needs. A few minor improvements would make it excellent.
+R0424,25-34,Male,South,Healthcare,Premium,9,5,5,4,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.
+R0425,45-54,Female,West,Finance,Premium,9,4,4,4,Yes,Great value for the price. Consistent quality and very easy to use.
+R0426,45-54,Female,Northeast,Retail,Standard,8,3,3,3,Yes,Okay experience overall. Customer service could be faster.
+R0427,25-34,Male,South,Finance,Standard,8,3,3,3,Yes,"Functional and reliable, though the interface could be more intuitive."
+R0428,55+,Male,South,Healthcare,Premium,8,4,3,3,Yes,Support is helpful but response times could be improved.
+R0429,45-54,Female,South,Healthcare,Standard,9,5,4,4,Yes,Product reliability is outstanding. Zero issues after months of use.
+R0430,45-54,Male,Midwest,Finance,Premium,9,5,5,5,Yes,Very impressed with the product performance. Highly satisfied overall.
+R0431,25-34,Male,South,Retail,Basic,9,5,5,5,Yes,Great value for the price. Consistent quality and very easy to use.
+R0432,25-34,Male,Midwest,Finance,Premium,7,4,4,3,Yes,"Mostly positive experience, but pricing could be more competitive."
+R0433,35-44,Female,Midwest,Retail,Standard,7,4,3,3,Yes,Average experience — the product is good but onboarding was slow.
+R0434,55+,Female,Northeast,Finance,Standard,10,5,5,5,Yes,Brilliant product backed by a genuinely helpful support team.
+R0435,45-54,Male,Northeast,Retail,Basic,6,2,3,1,No,The product crashes frequently and support has not addressed the root cause.
+R0436,45-54,Male,South,Finance,Standard,7,4,4,3,Yes,Support is helpful but response times could be improved.
+R0437,25-34,Male,Northeast,Healthcare,Standard,4,2,2,2,No,Terrible onboarding experience. We were left with very little guidance.
+R0438,55+,Female,South,Retail,Standard,5,2,1,1,No,The interface is confusing and support documentation is outdated.
+R0439,25-34,Female,South,Finance,Basic,0,2,2,3,No,Significant downtime issues have impacted our operations multiple times.
+R0440,35-44,Female,West,Finance,Standard,8,4,3,4,Yes,Average experience — the product is good but onboarding was slow.
+R0441,55+,Male,Midwest,Healthcare,Premium,9,5,5,4,Yes,Very impressed with the product performance. Highly satisfied overall.
+R0442,55+,Male,West,Healthcare,Premium,6,3,3,3,Yes,Not what we expected based on the sales pitch. Feels like bait and switch.
+R0443,45-54,Female,Northeast,Retail,Premium,6,3,1,1,No,The interface is confusing and support documentation is outdated.
+R0444,25-34,Female,Midwest,Retail,Basic,7,3,4,4,Yes,Works as expected. Would like to see better integration options in the future.
+R0445,45-54,Female,Northeast,Healthcare,Basic,8,4,3,3,Yes,Works fine for our needs. A few minor improvements would make it excellent.
+R0446,35-44,Male,South,Healthcare,Basic,10,5,5,4,Yes,Very impressed with the product performance. Highly satisfied overall.
+R0447,45-54,Male,West,Retail,Standard,10,5,5,4,Yes,Incredibly smooth experience. The product works exactly as advertised.
+R0448,35-44,Female,Northeast,Healthcare,Basic,6,1,2,3,Yes,Customer support is slow and unhelpful. Issues take too long to resolve.
+R0449,45-54,Male,South,Retail,Premium,2,2,2,2,No,Not what we expected based on the sales pitch. Feels like bait and switch.
+R0450,35-44,Male,West,Finance,Basic,10,5,5,4,Yes,Very impressed with the product performance. Highly satisfied overall.
+R0451,18-24,Female,South,Retail,Premium,8,4,3,3,Yes,"Product is decent and does what it needs to, but nothing remarkable."
+R0452,35-44,Female,Midwest,Healthcare,Standard,1,1,2,1,No,Would not recommend. The product lacks key features competitors already offer.
+R0453,45-54,Female,West,Finance,Standard,3,3,2,1,No,Pricing increased with no improvement in product or service quality.
+R0454,35-44,Female,South,Healthcare,Standard,8,3,4,4,Yes,Okay experience overall. Customer service could be faster.
+R0455,18-24,Male,South,Finance,Premium,10,5,4,4,Yes,Very impressed with the product performance. Highly satisfied overall.
+R0456,35-44,Female,South,Finance,Basic,8,3,4,3,Yes,Meets basic requirements but lacks some advanced features we expected.
+R0457,25-34,Male,South,Healthcare,Basic,9,5,4,4,Yes,Incredibly smooth experience. The product works exactly as advertised.
+R0458,25-34,Non-binary / Prefer not to say,Midwest,Finance,Basic,10,4,5,5,Yes,Seamless experience throughout. Would recommend to colleagues without hesitation.
+R0459,35-44,Male,Northeast,Finance,Basic,5,3,3,3,Yes,The product crashes frequently and support has not addressed the root cause.
+R0460,18-24,Male,Northeast,Healthcare,Standard,10,5,4,5,Yes,Impressed by how quickly new features are rolled out. Keeps getting better.
+R0461,45-54,Female,South,Healthcare,Premium,7,3,4,3,Yes,Meets basic requirements but lacks some advanced features we expected.
+R0462,25-34,Male,South,Healthcare,Standard,9,5,5,4,Yes,Seamless experience throughout. Would recommend to colleagues without hesitation.
+R0463,35-44,Female,South,Finance,Premium,10,4,5,5,Yes,The support team is amazing. Any issue was resolved within the same day.
+R0464,25-34,Male,Midwest,Finance,Standard,10,4,5,4,Yes,Very impressed with the product performance. Highly satisfied overall.
+R0465,55+,Female,South,Healthcare,Premium,9,5,5,4,Yes,Consistently delivers on its promises. Very happy with the overall experience.
+R0466,55+,Female,Northeast,Finance,Basic,9,5,4,4,Yes,Consistently delivers on its promises. Very happy with the overall experience.
+R0467,25-34,Male,South,Finance,Basic,10,5,5,5,Yes,The support team is amazing. Any issue was resolved within the same day.
+R0468,25-34,Male,Midwest,Healthcare,Standard,8,4,4,3,Yes,Works fine for our needs. A few minor improvements would make it excellent.
+R0469,45-54,Male,Northeast,Finance,Premium,7,4,3,3,Yes,Meets basic requirements but lacks some advanced features we expected.
+R0470,45-54,Female,Midwest,Finance,Basic,7,4,4,4,Yes,Good product overall. The mobile experience needs more work though.
+R0471,35-44,Female,South,Retail,Premium,6,3,1,1,No,Not what we expected based on the sales pitch. Feels like bait and switch.
+R0472,25-34,Female,Northeast,Finance,Basic,8,3,4,3,Yes,Does the job well enough. Not exceptional but not disappointing either.
+R0473,18-24,Male,Midwest,Finance,Standard,10,4,5,4,Yes,Great value for the price. Consistent quality and very easy to use.
+R0474,18-24,Male,South,Healthcare,Premium,0,2,2,2,Yes,Poor communication from the team. We are left waiting on critical updates.
+R0475,35-44,Female,South,Finance,Standard,1,1,2,2,No,Too many bugs and technical issues. Very frustrating to use on a daily basis.
+R0476,25-34,Male,West,Finance,Premium,7,3,3,4,Yes,"Functional and reliable, though the interface could be more intuitive."
+R0477,45-54,Female,West,Finance,Standard,7,4,4,3,Yes,Average experience — the product is good but onboarding was slow.
+R0478,35-44,Male,South,Finance,Standard,7,3,4,3,Yes,Average experience — the product is good but onboarding was slow.
+R0479,25-34,Male,Midwest,Healthcare,Premium,2,1,2,1,No,Significant downtime issues have impacted our operations multiple times.
+R0480,25-34,Male,Northeast,Finance,Standard,10,5,4,5,Yes,Product reliability is outstanding. Zero issues after months of use.
+R0481,25-34,Male,Midwest,Healthcare,Standard,10,4,5,4,Yes,The support team is amazing. Any issue was resolved within the same day.
+R0482,35-44,Male,Northeast,Retail,Standard,8,4,4,3,Yes,"Functional and reliable, though the interface could be more intuitive."
+R0483,45-54,Male,South,Healthcare,Standard,7,4,4,4,Yes,"Mostly positive experience, but pricing could be more competitive."
+R0484,55+,Male,Northeast,Healthcare,Standard,9,5,5,4,Yes,The support team is amazing. Any issue was resolved within the same day.
+R0485,25-34,Male,South,Finance,Basic,6,2,2,2,No,Pricing increased with no improvement in product or service quality.
+R0486,55+,Male,West,Healthcare,Premium,8,4,4,3,Yes,"Product is decent and does what it needs to, but nothing remarkable."
+R0487,35-44,Female,West,Healthcare,Premium,10,4,4,4,Yes,Very impressed with the product performance. Highly satisfied overall.
+R0488,25-34,Male,Midwest,Finance,Basic,8,3,4,3,Yes,Adequate for current needs but we may explore alternatives as we scale.
+R0489,35-44,Female,South,Retail,Standard,7,4,3,4,Yes,"Functional and reliable, though the interface could be more intuitive."
+R0490,25-34,Male,Northeast,Healthcare,Standard,9,4,4,5,Yes,Product reliability is outstanding. Zero issues after months of use.
+R0491,25-34,Non-binary / Prefer not to say,South,Healthcare,Standard,9,5,5,4,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.
+R0492,25-34,Male,South,Finance,Standard,9,5,4,4,Yes,Exceptional service quality. The team went above and beyond every time.
+R0493,55+,Female,South,Finance,Standard,10,4,4,5,Yes,Consistently delivers on its promises. Very happy with the overall experience.
+R0494,25-34,Male,Northeast,Finance,Standard,10,4,5,4,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.
+R0495,25-34,Non-binary / Prefer not to say,West,Finance,Standard,9,4,5,5,Yes,Impressed by how quickly new features are rolled out. Keeps getting better.
+R0496,55+,Male,West,Healthcare,Premium,10,4,5,4,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.
+R0497,25-34,Female,West,Healthcare,Standard,7,3,4,3,Yes,"Mostly positive experience, but pricing could be more competitive."
+R0498,55+,Female,West,Finance,Standard,9,5,5,5,Yes,Consistently delivers on its promises. Very happy with the overall experience.
+R0499,25-34,Male,South,Finance,Standard,9,4,4,5,Yes,Incredibly smooth experience. The product works exactly as advertised.
+R0500,35-44,Female,West,Retail,Standard,5,1,2,2,Yes,Not satisfied with the overall experience. Expected much better for the cost.

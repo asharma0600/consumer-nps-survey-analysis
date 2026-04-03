@@ -1,0 +1,501 @@
+respondent_id,age_group,gender,region,industry,product_line,nps_score,nps_group,satisfaction_rating,ease_of_use_rating,support_rating,would_purchase_again,open_ended_feedback,sentiment_score,sentiment_category
+R0001,25-34,Non-binary / Prefer not to say,South,Finance,Basic,7,Passive,4,3,3,Yes,Okay experience overall. Customer service could be faster.,0.2263,Positive
+R0002,25-34,Male,West,Finance,Standard,7,Passive,4,3,3,Yes,Works fine for our needs. A few minor improvements would make it excellent.,0.7783,Positive
+R0003,18-24,Non-binary / Prefer not to say,West,Healthcare,Basic,10,Promoter,5,4,4,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.,0.2415,Positive
+R0004,25-34,Male,South,Finance,Basic,8,Passive,3,4,4,Yes,Average experience — the product is good but onboarding was slow.,0.2382,Positive
+R0005,35-44,Male,Midwest,Finance,Standard,0,Detractor,1,3,2,No,Too many bugs and technical issues. Very frustrating to use on a daily basis.,-0.4927,Negative
+R0006,45-54,Male,South,Finance,Basic,9,Promoter,4,4,5,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.,0.802,Positive
+R0007,35-44,Male,Northeast,Retail,Premium,9,Promoter,5,5,4,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.,0.2415,Positive
+R0008,45-54,Male,Northeast,Finance,Standard,7,Passive,4,3,4,Yes,Average experience — the product is good but onboarding was slow.,0.2382,Positive
+R0009,25-34,Female,Northeast,Retail,Basic,5,Detractor,3,2,1,Yes,The interface is confusing and support documentation is outdated.,0.2023,Positive
+R0010,45-54,Male,South,Finance,Basic,9,Promoter,4,4,4,Yes,The support team is amazing. Any issue was resolved within the same day.,0.802,Positive
+R0011,55+,Female,West,Retail,Standard,9,Promoter,4,5,5,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.,0.8885,Positive
+R0012,55+,Male,Northeast,Healthcare,Standard,7,Passive,3,4,4,Yes,Meets basic requirements but lacks some advanced features we expected.,0.3612,Positive
+R0013,25-34,Male,West,Finance,Basic,10,Promoter,5,5,4,Yes,Product reliability is outstanding. Zero issues after months of use.,0.6124,Positive
+R0014,35-44,Male,West,Healthcare,Premium,9,Promoter,4,4,5,Yes,The support team is amazing. Any issue was resolved within the same day.,0.802,Positive
+R0015,45-54,Male,Northeast,Retail,Standard,9,Promoter,5,5,5,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.,0.8885,Positive
+R0016,45-54,Female,Northeast,Finance,Basic,8,Passive,4,3,3,Yes,Okay experience overall. Customer service could be faster.,0.2263,Positive
+R0017,55+,Female,Midwest,Healthcare,Standard,10,Promoter,5,5,5,Yes,Impressed by how quickly new features are rolled out. Keeps getting better.,0.7184,Positive
+R0018,25-34,Female,South,Retail,Standard,8,Passive,3,3,4,Yes,"Generally satisfied, but there are occasional bugs that need attention.",0.2263,Positive
+R0019,18-24,Female,South,Finance,Premium,9,Promoter,4,4,4,Yes,Brilliant product backed by a genuinely helpful support team.,0.8555,Positive
+R0020,35-44,Female,Midwest,Healthcare,Basic,7,Passive,4,4,4,Yes,"Generally satisfied, but there are occasional bugs that need attention.",0.2263,Positive
+R0021,18-24,Female,Midwest,Finance,Premium,7,Passive,3,4,4,Yes,Good product overall. The mobile experience needs more work though.,0.4404,Positive
+R0022,25-34,Male,South,Healthcare,Basic,9,Promoter,4,5,5,Yes,Best product in this category. Exceeded my expectations in every way.,0.6369,Positive
+R0023,25-34,Male,West,Retail,Standard,8,Passive,3,4,3,Yes,Reasonable quality for the price. Setup took longer than expected.,0.0,Neutral
+R0024,55+,Female,Northeast,Retail,Standard,7,Passive,3,4,3,Yes,Does the job well enough. Not exceptional but not disappointing either.,0.6584,Positive
+R0025,45-54,Female,Midwest,Healthcare,Basic,6,Detractor,1,2,3,Yes,Customer support is slow and unhelpful. Issues take too long to resolve.,0.6486,Positive
+R0026,35-44,Female,West,Healthcare,Standard,4,Detractor,1,1,1,Yes,Customer support is slow and unhelpful. Issues take too long to resolve.,0.6486,Positive
+R0027,35-44,Male,Northeast,Healthcare,Premium,7,Passive,3,3,4,Yes,"Generally satisfied, but there are occasional bugs that need attention.",0.2263,Positive
+R0028,25-34,Female,South,Finance,Premium,2,Detractor,2,3,1,No,Multiple unresolved issues over several months. Very poor responsiveness.,-0.5256,Negative
+R0029,55+,Male,South,Healthcare,Basic,9,Promoter,5,5,5,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.,0.802,Positive
+R0030,18-24,Female,South,Healthcare,Basic,9,Promoter,5,4,4,Yes,Exceptional service quality. The team went above and beyond every time.,0.0,Neutral
+R0031,55+,Male,Northeast,Finance,Premium,9,Promoter,4,4,4,Yes,Impressed by how quickly new features are rolled out. Keeps getting better.,0.7184,Positive
+R0032,25-34,Female,South,Healthcare,Premium,9,Promoter,4,5,4,Yes,Great value for the price. Consistent quality and very easy to use.,0.8655,Positive
+R0033,25-34,Female,South,Finance,Basic,7,Passive,3,4,4,Yes,Solid product with room for improvement in reporting and analytics features.,0.5574,Positive
+R0034,45-54,Male,Northeast,Healthcare,Standard,8,Passive,4,3,3,Yes,Works fine for our needs. A few minor improvements would make it excellent.,0.7783,Positive
+R0035,45-54,Male,South,Healthcare,Standard,8,Passive,4,4,3,Yes,Reasonable quality for the price. Setup took longer than expected.,0.0,Neutral
+R0036,25-34,Female,Midwest,Retail,Basic,7,Passive,3,4,4,Yes,"Functional and reliable, though the interface could be more intuitive.",0.0,Neutral
+R0037,25-34,Male,West,Retail,Basic,1,Detractor,1,2,1,No,Too many bugs and technical issues. Very frustrating to use on a daily basis.,-0.4927,Negative
+R0038,35-44,Female,South,Finance,Basic,8,Passive,4,3,3,Yes,"Generally satisfied, but there are occasional bugs that need attention.",0.2263,Positive
+R0039,18-24,Female,West,Finance,Standard,6,Detractor,1,1,1,Yes,Would not recommend. The product lacks key features competitors already offer.,-0.2755,Negative
+R0040,25-34,Female,West,Retail,Premium,7,Passive,3,4,3,Yes,"Generally satisfied, but there are occasional bugs that need attention.",0.2263,Positive
+R0041,35-44,Male,Northeast,Retail,Standard,10,Promoter,4,4,5,Yes,"Excellent product quality, highly recommend to anyone looking for reliability.",0.7574,Positive
+R0042,18-24,Male,South,Healthcare,Basic,4,Detractor,2,2,3,No,Too many bugs and technical issues. Very frustrating to use on a daily basis.,-0.4927,Negative
+R0043,35-44,Female,South,Healthcare,Standard,9,Promoter,4,5,4,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.,0.2415,Positive
+R0044,25-34,Male,South,Finance,Premium,9,Promoter,5,5,4,Yes,"Excellent product quality, highly recommend to anyone looking for reliability.",0.7574,Positive
+R0045,35-44,Female,Northeast,Finance,Basic,1,Detractor,1,1,1,No,Very disappointed. The product does not deliver on what was promised.,-0.2247,Negative
+R0046,25-34,Non-binary / Prefer not to say,Midwest,Retail,Standard,10,Promoter,4,5,4,Yes,Exceptional service quality. The team went above and beyond every time.,0.0,Neutral
+R0047,45-54,Female,South,Finance,Basic,10,Promoter,5,5,5,Yes,Impressed by how quickly new features are rolled out. Keeps getting better.,0.7184,Positive
+R0048,45-54,Male,Northeast,Finance,Basic,9,Promoter,4,5,5,Yes,Best product in this category. Exceeded my expectations in every way.,0.6369,Positive
+R0049,55+,Non-binary / Prefer not to say,West,Finance,Basic,8,Passive,4,4,3,Yes,"Product is decent and does what it needs to, but nothing remarkable.",-0.5975,Negative
+R0050,55+,Male,West,Retail,Premium,7,Passive,3,4,3,Yes,Does the job well enough. Not exceptional but not disappointing either.,0.6584,Positive
+R0051,25-34,Male,West,Healthcare,Basic,9,Promoter,4,4,5,Yes,Great value for the price. Consistent quality and very easy to use.,0.8655,Positive
+R0052,35-44,Female,South,Finance,Basic,10,Promoter,5,5,4,Yes,Product reliability is outstanding. Zero issues after months of use.,0.6124,Positive
+R0053,35-44,Non-binary / Prefer not to say,Northeast,Finance,Premium,4,Detractor,1,2,2,Yes,Would not recommend. The product lacks key features competitors already offer.,-0.2755,Negative
+R0054,45-54,Female,South,Finance,Basic,10,Promoter,4,5,5,Yes,Exceptional service quality. The team went above and beyond every time.,0.0,Neutral
+R0055,45-54,Female,West,Retail,Standard,9,Promoter,4,5,5,Yes,Seamless experience throughout. Would recommend to colleagues without hesitation.,0.5129,Positive
+R0056,35-44,Female,South,Finance,Premium,7,Passive,3,4,3,Yes,Reasonable quality for the price. Setup took longer than expected.,0.0,Neutral
+R0057,55+,Male,Midwest,Healthcare,Standard,9,Promoter,5,4,5,Yes,Best product in this category. Exceeded my expectations in every way.,0.6369,Positive
+R0058,18-24,Female,South,Healthcare,Standard,8,Passive,3,3,3,Yes,Adequate for current needs but we may explore alternatives as we scale.,0.1154,Positive
+R0059,18-24,Male,West,Finance,Basic,7,Passive,3,4,4,Yes,Does the job well enough. Not exceptional but not disappointing either.,0.6584,Positive
+R0060,35-44,Female,Northeast,Finance,Basic,9,Promoter,4,5,5,Yes,Impressed by how quickly new features are rolled out. Keeps getting better.,0.7184,Positive
+R0061,18-24,Female,South,Finance,Premium,0,Detractor,2,2,1,Yes,The product crashes frequently and support has not addressed the root cause.,0.4019,Positive
+R0062,55+,Female,Midwest,Retail,Basic,5,Detractor,3,2,1,No,Not what we expected based on the sales pitch. Feels like bait and switch.,0.3612,Positive
+R0063,35-44,Male,Northeast,Retail,Premium,5,Detractor,1,2,2,No,Not what we expected based on the sales pitch. Feels like bait and switch.,0.3612,Positive
+R0064,45-54,Male,Northeast,Healthcare,Basic,7,Passive,4,3,4,Yes,Works fine for our needs. A few minor improvements would make it excellent.,0.7783,Positive
+R0065,35-44,Female,South,Healthcare,Premium,9,Promoter,5,4,4,Yes,Consistently delivers on its promises. Very happy with the overall experience.,0.7645,Positive
+R0066,45-54,Female,South,Finance,Basic,5,Detractor,2,2,1,Yes,The interface is confusing and support documentation is outdated.,0.2023,Positive
+R0067,25-34,Female,Northeast,Healthcare,Basic,9,Promoter,5,4,5,Yes,Incredibly smooth experience. The product works exactly as advertised.,0.0,Neutral
+R0068,18-24,Female,South,Finance,Basic,8,Passive,4,3,3,Yes,Adequate for current needs but we may explore alternatives as we scale.,0.1154,Positive
+R0069,35-44,Female,Northeast,Finance,Standard,2,Detractor,3,2,1,Yes,Not reliable enough for our business needs. Exploring other options now.,0.0,Neutral
+R0070,35-44,Female,Northeast,Finance,Standard,8,Passive,4,4,4,Yes,Works fine for our needs. A few minor improvements would make it excellent.,0.7783,Positive
+R0071,35-44,Female,South,Healthcare,Basic,10,Promoter,4,5,4,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.,0.2415,Positive
+R0072,35-44,Male,South,Retail,Standard,7,Passive,4,4,3,Yes,Works as expected. Would like to see better integration options in the future.,0.6597,Positive
+R0073,25-34,Female,Midwest,Finance,Premium,5,Detractor,1,2,2,No,The product crashes frequently and support has not addressed the root cause.,0.4019,Positive
+R0074,25-34,Non-binary / Prefer not to say,West,Healthcare,Basic,9,Promoter,5,4,4,Yes,The support team is amazing. Any issue was resolved within the same day.,0.802,Positive
+R0075,18-24,Male,Northeast,Finance,Basic,8,Passive,3,4,4,Yes,Average experience — the product is good but onboarding was slow.,0.2382,Positive
+R0076,25-34,Female,Northeast,Retail,Basic,9,Promoter,5,5,4,Yes,The support team is amazing. Any issue was resolved within the same day.,0.802,Positive
+R0077,18-24,Female,South,Retail,Premium,5,Detractor,2,3,3,No,Pricing increased with no improvement in product or service quality.,-0.0976,Negative
+R0078,45-54,Male,Northeast,Retail,Premium,7,Passive,3,4,4,Yes,Works as expected. Would like to see better integration options in the future.,0.6597,Positive
+R0079,55+,Male,Midwest,Retail,Standard,8,Passive,3,3,4,Yes,Average experience — the product is good but onboarding was slow.,0.2382,Positive
+R0080,55+,Female,Midwest,Retail,Premium,9,Promoter,4,4,4,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.,0.8885,Positive
+R0081,18-24,Female,South,Retail,Standard,1,Detractor,2,3,1,No,Poor communication from the team. We are left waiting on critical updates.,-0.6597,Negative
+R0082,55+,Male,Northeast,Retail,Basic,9,Promoter,4,4,5,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.,0.8885,Positive
+R0083,25-34,Non-binary / Prefer not to say,West,Finance,Standard,10,Promoter,5,4,4,Yes,Impressed by how quickly new features are rolled out. Keeps getting better.,0.7184,Positive
+R0084,35-44,Male,Midwest,Finance,Premium,6,Detractor,1,3,2,No,Not reliable enough for our business needs. Exploring other options now.,0.0,Neutral
+R0085,45-54,Female,Northeast,Finance,Basic,6,Detractor,2,3,1,No,Poor communication from the team. We are left waiting on critical updates.,-0.6597,Negative
+R0086,35-44,Male,West,Finance,Basic,9,Promoter,5,5,5,Yes,Product reliability is outstanding. Zero issues after months of use.,0.6124,Positive
+R0087,25-34,Female,South,Healthcare,Basic,10,Promoter,4,5,5,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.,0.8885,Positive
+R0088,45-54,Male,West,Finance,Basic,9,Promoter,5,4,4,Yes,Best product in this category. Exceeded my expectations in every way.,0.6369,Positive
+R0089,18-24,Non-binary / Prefer not to say,Midwest,Finance,Premium,9,Promoter,4,4,5,Yes,The support team is amazing. Any issue was resolved within the same day.,0.802,Positive
+R0090,55+,Non-binary / Prefer not to say,South,Finance,Basic,10,Promoter,5,4,4,Yes,Consistently delivers on its promises. Very happy with the overall experience.,0.7645,Positive
+R0091,45-54,Female,Midwest,Retail,Basic,7,Passive,4,4,3,Yes,"Functional and reliable, though the interface could be more intuitive.",0.0,Neutral
+R0092,35-44,Male,Midwest,Healthcare,Basic,10,Promoter,5,5,4,Yes,Very impressed with the product performance. Highly satisfied overall.,0.7569,Positive
+R0093,18-24,Female,South,Finance,Premium,10,Promoter,5,4,5,Yes,Incredibly smooth experience. The product works exactly as advertised.,0.0,Neutral
+R0094,25-34,Male,West,Healthcare,Premium,8,Passive,3,4,3,Yes,Solid product with room for improvement in reporting and analytics features.,0.5574,Positive
+R0095,18-24,Non-binary / Prefer not to say,Northeast,Retail,Standard,8,Passive,3,3,4,Yes,Support is helpful but response times could be improved.,0.7845,Positive
+R0096,55+,Male,South,Retail,Standard,10,Promoter,4,4,5,Yes,The support team is amazing. Any issue was resolved within the same day.,0.802,Positive
+R0097,35-44,Female,Midwest,Finance,Standard,10,Promoter,5,5,5,Yes,Great value for the price. Consistent quality and very easy to use.,0.8655,Positive
+R0098,55+,Male,Midwest,Retail,Premium,8,Passive,4,3,3,Yes,"Product is decent and does what it needs to, but nothing remarkable.",-0.5975,Negative
+R0099,35-44,Female,Midwest,Healthcare,Standard,7,Passive,4,3,4,Yes,Works fine for our needs. A few minor improvements would make it excellent.,0.7783,Positive
+R0100,25-34,Female,Northeast,Retail,Premium,0,Detractor,1,2,1,Yes,Not reliable enough for our business needs. Exploring other options now.,0.0,Neutral
+R0101,45-54,Female,Midwest,Retail,Standard,9,Promoter,5,5,4,Yes,Exceptional service quality. The team went above and beyond every time.,0.0,Neutral
+R0102,25-34,Female,West,Retail,Premium,6,Detractor,2,2,1,Yes,Not what we expected based on the sales pitch. Feels like bait and switch.,0.3612,Positive
+R0103,35-44,Male,West,Retail,Basic,4,Detractor,1,1,2,No,Very disappointed. The product does not deliver on what was promised.,-0.2247,Negative
+R0104,18-24,Male,West,Retail,Basic,3,Detractor,1,2,1,No,Significant downtime issues have impacted our operations multiple times.,0.2023,Positive
+R0105,35-44,Male,West,Retail,Premium,7,Passive,3,4,4,Yes,Support is helpful but response times could be improved.,0.7845,Positive
+R0106,35-44,Male,Midwest,Healthcare,Premium,7,Passive,4,3,3,Yes,Reasonable quality for the price. Setup took longer than expected.,0.0,Neutral
+R0107,45-54,Non-binary / Prefer not to say,West,Finance,Premium,8,Passive,4,4,3,Yes,"Mostly positive experience, but pricing could be more competitive.",0.5844,Positive
+R0108,55+,Female,Northeast,Finance,Basic,9,Promoter,5,5,5,Yes,Exceptional service quality. The team went above and beyond every time.,0.0,Neutral
+R0109,55+,Female,Northeast,Finance,Standard,6,Detractor,2,3,3,No,The product crashes frequently and support has not addressed the root cause.,0.4019,Positive
+R0110,25-34,Male,South,Finance,Premium,1,Detractor,2,3,1,No,Not reliable enough for our business needs. Exploring other options now.,0.0,Neutral
+R0111,35-44,Female,South,Finance,Premium,8,Passive,4,3,3,Yes,Reasonable quality for the price. Setup took longer than expected.,0.0,Neutral
+R0112,35-44,Male,Northeast,Retail,Standard,10,Promoter,4,5,5,Yes,Incredibly smooth experience. The product works exactly as advertised.,0.0,Neutral
+R0113,45-54,Male,Northeast,Healthcare,Standard,10,Promoter,5,5,4,Yes,Seamless experience throughout. Would recommend to colleagues without hesitation.,0.5129,Positive
+R0114,35-44,Male,Midwest,Retail,Standard,1,Detractor,1,3,3,No,Multiple unresolved issues over several months. Very poor responsiveness.,-0.5256,Negative
+R0115,35-44,Female,Midwest,Finance,Premium,8,Passive,4,3,3,Yes,Average experience — the product is good but onboarding was slow.,0.2382,Positive
+R0116,55+,Male,West,Finance,Basic,9,Promoter,5,5,5,Yes,Very impressed with the product performance. Highly satisfied overall.,0.7569,Positive
+R0117,35-44,Non-binary / Prefer not to say,South,Healthcare,Standard,8,Passive,4,4,4,Yes,"Functional and reliable, though the interface could be more intuitive.",0.0,Neutral
+R0118,25-34,Male,Northeast,Healthcare,Basic,10,Promoter,5,5,5,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.,0.8885,Positive
+R0119,25-34,Female,Northeast,Healthcare,Premium,9,Promoter,5,4,4,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.,0.8885,Positive
+R0120,35-44,Female,Northeast,Healthcare,Basic,10,Promoter,5,5,5,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.,0.802,Positive
+R0121,25-34,Male,Northeast,Healthcare,Basic,4,Detractor,1,2,1,No,Product quality is disappointing. Not worth the price we are paying.,-0.5948,Negative
+R0122,35-44,Male,Midwest,Finance,Standard,7,Passive,4,3,3,Yes,Does the job well enough. Not exceptional but not disappointing either.,0.6584,Positive
+R0123,18-24,Female,South,Healthcare,Premium,9,Promoter,5,4,4,Yes,Exceptional service quality. The team went above and beyond every time.,0.0,Neutral
+R0124,55+,Male,Midwest,Retail,Premium,10,Promoter,5,5,4,Yes,"Excellent product quality, highly recommend to anyone looking for reliability.",0.7574,Positive
+R0125,25-34,Male,Midwest,Finance,Standard,10,Promoter,4,4,5,Yes,Very impressed with the product performance. Highly satisfied overall.,0.7569,Positive
+R0126,25-34,Female,South,Healthcare,Basic,9,Promoter,4,4,5,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.,0.802,Positive
+R0127,45-54,Female,South,Finance,Basic,1,Detractor,3,3,1,No,Poor communication from the team. We are left waiting on critical updates.,-0.6597,Negative
+R0128,35-44,Female,Northeast,Healthcare,Standard,4,Detractor,3,3,2,Yes,Not reliable enough for our business needs. Exploring other options now.,0.0,Neutral
+R0129,18-24,Male,Northeast,Healthcare,Basic,1,Detractor,1,2,2,Yes,Too many bugs and technical issues. Very frustrating to use on a daily basis.,-0.4927,Negative
+R0130,55+,Female,South,Retail,Standard,10,Promoter,4,4,4,Yes,The support team is amazing. Any issue was resolved within the same day.,0.802,Positive
+R0131,18-24,Female,South,Retail,Standard,8,Passive,4,3,3,Yes,Average experience — the product is good but onboarding was slow.,0.2382,Positive
+R0132,25-34,Male,Midwest,Finance,Standard,8,Passive,3,4,3,Yes,Adequate for current needs but we may explore alternatives as we scale.,0.1154,Positive
+R0133,25-34,Non-binary / Prefer not to say,South,Healthcare,Basic,10,Promoter,4,5,4,Yes,Seamless experience throughout. Would recommend to colleagues without hesitation.,0.5129,Positive
+R0134,25-34,Male,Northeast,Healthcare,Basic,9,Promoter,5,4,4,Yes,"Excellent product quality, highly recommend to anyone looking for reliability.",0.7574,Positive
+R0135,25-34,Female,Northeast,Finance,Standard,9,Promoter,5,5,5,Yes,Very impressed with the product performance. Highly satisfied overall.,0.7569,Positive
+R0136,55+,Male,Midwest,Retail,Premium,9,Promoter,5,5,5,Yes,Very impressed with the product performance. Highly satisfied overall.,0.7569,Positive
+R0137,45-54,Male,Northeast,Finance,Premium,9,Promoter,5,5,5,Yes,Exceptional service quality. The team went above and beyond every time.,0.0,Neutral
+R0138,35-44,Female,Midwest,Retail,Basic,9,Promoter,4,5,4,Yes,Brilliant product backed by a genuinely helpful support team.,0.8555,Positive
+R0139,25-34,Male,South,Healthcare,Basic,8,Passive,3,3,3,Yes,Does the job well enough. Not exceptional but not disappointing either.,0.6584,Positive
+R0140,35-44,Male,South,Healthcare,Standard,8,Passive,3,4,3,Yes,Works as expected. Would like to see better integration options in the future.,0.6597,Positive
+R0141,35-44,Male,Midwest,Healthcare,Basic,1,Detractor,2,2,3,No,The product crashes frequently and support has not addressed the root cause.,0.4019,Positive
+R0142,55+,Male,West,Healthcare,Standard,7,Passive,4,4,4,Yes,"Generally satisfied, but there are occasional bugs that need attention.",0.2263,Positive
+R0143,45-54,Female,South,Finance,Standard,10,Promoter,5,4,5,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.,0.802,Positive
+R0144,55+,Female,West,Healthcare,Premium,9,Promoter,4,5,4,Yes,Product reliability is outstanding. Zero issues after months of use.,0.6124,Positive
+R0145,55+,Male,Northeast,Retail,Standard,6,Detractor,2,1,1,No,Not reliable enough for our business needs. Exploring other options now.,0.0,Neutral
+R0146,45-54,Male,West,Healthcare,Basic,8,Passive,3,3,3,Yes,Does the job well enough. Not exceptional but not disappointing either.,0.6584,Positive
+R0147,25-34,Female,South,Finance,Standard,9,Promoter,5,5,5,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.,0.802,Positive
+R0148,55+,Male,West,Finance,Standard,10,Promoter,4,5,4,Yes,Great value for the price. Consistent quality and very easy to use.,0.8655,Positive
+R0149,35-44,Male,South,Finance,Basic,8,Passive,3,3,3,Yes,"Generally satisfied, but there are occasional bugs that need attention.",0.2263,Positive
+R0150,55+,Male,South,Retail,Standard,2,Detractor,2,2,2,No,Significant downtime issues have impacted our operations multiple times.,0.2023,Positive
+R0151,18-24,Female,South,Healthcare,Basic,8,Passive,3,4,4,Yes,Okay experience overall. Customer service could be faster.,0.2263,Positive
+R0152,45-54,Female,South,Retail,Premium,10,Promoter,5,5,4,Yes,Consistently delivers on its promises. Very happy with the overall experience.,0.7645,Positive
+R0153,25-34,Male,Northeast,Retail,Basic,10,Promoter,5,5,5,Yes,Consistently delivers on its promises. Very happy with the overall experience.,0.7645,Positive
+R0154,35-44,Female,West,Healthcare,Premium,9,Promoter,5,5,5,Yes,Consistently delivers on its promises. Very happy with the overall experience.,0.7645,Positive
+R0155,18-24,Female,Northeast,Finance,Premium,10,Promoter,5,5,5,Yes,Seamless experience throughout. Would recommend to colleagues without hesitation.,0.5129,Positive
+R0156,25-34,Male,South,Finance,Standard,5,Detractor,2,2,1,No,Not reliable enough for our business needs. Exploring other options now.,0.0,Neutral
+R0157,45-54,Female,Midwest,Healthcare,Basic,10,Promoter,4,5,5,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.,0.2415,Positive
+R0158,55+,Female,Midwest,Finance,Premium,5,Detractor,2,2,3,Yes,Too many bugs and technical issues. Very frustrating to use on a daily basis.,-0.4927,Negative
+R0159,25-34,Female,South,Finance,Basic,8,Passive,3,4,3,Yes,Does the job well enough. Not exceptional but not disappointing either.,0.6584,Positive
+R0160,55+,Female,South,Finance,Premium,0,Detractor,1,3,1,Yes,Poor communication from the team. We are left waiting on critical updates.,-0.6597,Negative
+R0161,45-54,Male,South,Finance,Standard,4,Detractor,2,3,1,No,Significant downtime issues have impacted our operations multiple times.,0.2023,Positive
+R0162,45-54,Female,West,Finance,Basic,8,Passive,4,4,4,Yes,Adequate for current needs but we may explore alternatives as we scale.,0.1154,Positive
+R0163,55+,Female,Northeast,Retail,Premium,7,Passive,3,3,4,Yes,Works as expected. Would like to see better integration options in the future.,0.6597,Positive
+R0164,35-44,Female,Midwest,Healthcare,Standard,3,Detractor,1,3,1,Yes,Poor communication from the team. We are left waiting on critical updates.,-0.6597,Negative
+R0165,45-54,Male,Midwest,Finance,Standard,9,Promoter,4,4,5,Yes,Brilliant product backed by a genuinely helpful support team.,0.8555,Positive
+R0166,55+,Male,Midwest,Retail,Standard,9,Promoter,5,5,4,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.,0.8885,Positive
+R0167,25-34,Male,Northeast,Healthcare,Standard,7,Passive,3,3,3,Yes,Solid product with room for improvement in reporting and analytics features.,0.5574,Positive
+R0168,35-44,Female,Midwest,Finance,Standard,3,Detractor,2,2,1,No,The interface is confusing and support documentation is outdated.,0.2023,Positive
+R0169,18-24,Female,Northeast,Retail,Basic,9,Promoter,4,5,5,Yes,Product reliability is outstanding. Zero issues after months of use.,0.6124,Positive
+R0170,35-44,Male,West,Finance,Standard,7,Passive,4,4,4,Yes,Average experience — the product is good but onboarding was slow.,0.2382,Positive
+R0171,18-24,Female,Northeast,Retail,Basic,8,Passive,4,4,3,Yes,Meets basic requirements but lacks some advanced features we expected.,0.3612,Positive
+R0172,25-34,Male,South,Finance,Basic,6,Detractor,1,2,3,No,Not reliable enough for our business needs. Exploring other options now.,0.0,Neutral
+R0173,45-54,Male,South,Finance,Standard,9,Promoter,4,5,5,Yes,Great value for the price. Consistent quality and very easy to use.,0.8655,Positive
+R0174,35-44,Male,Northeast,Retail,Premium,9,Promoter,5,5,5,Yes,Consistently delivers on its promises. Very happy with the overall experience.,0.7645,Positive
+R0175,25-34,Male,South,Finance,Basic,4,Detractor,1,2,1,No,Not reliable enough for our business needs. Exploring other options now.,0.0,Neutral
+R0176,25-34,Female,South,Healthcare,Basic,9,Promoter,4,5,4,Yes,Great value for the price. Consistent quality and very easy to use.,0.8655,Positive
+R0177,25-34,Female,Northeast,Healthcare,Premium,0,Detractor,3,2,1,Yes,Would not recommend. The product lacks key features competitors already offer.,-0.2755,Negative
+R0178,25-34,Female,Northeast,Healthcare,Basic,10,Promoter,4,4,4,Yes,Brilliant product backed by a genuinely helpful support team.,0.8555,Positive
+R0179,45-54,Female,West,Finance,Standard,8,Passive,4,3,3,Yes,Adequate for current needs but we may explore alternatives as we scale.,0.1154,Positive
+R0180,25-34,Male,West,Healthcare,Basic,6,Detractor,2,2,1,No,Customer support is slow and unhelpful. Issues take too long to resolve.,0.6486,Positive
+R0181,25-34,Male,Northeast,Finance,Standard,9,Promoter,5,5,5,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.,0.802,Positive
+R0182,55+,Female,Midwest,Healthcare,Standard,0,Detractor,2,1,3,No,The interface is confusing and support documentation is outdated.,0.2023,Positive
+R0183,35-44,Male,South,Finance,Standard,8,Passive,4,4,3,Yes,Works fine for our needs. A few minor improvements would make it excellent.,0.7783,Positive
+R0184,35-44,Male,West,Retail,Basic,8,Passive,3,4,4,Yes,"Functional and reliable, though the interface could be more intuitive.",0.0,Neutral
+R0185,55+,Female,West,Retail,Standard,3,Detractor,1,3,2,No,Customer support is slow and unhelpful. Issues take too long to resolve.,0.6486,Positive
+R0186,18-24,Male,South,Finance,Basic,9,Promoter,5,5,4,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.,0.802,Positive
+R0187,25-34,Female,West,Finance,Basic,10,Promoter,4,5,5,Yes,Incredibly smooth experience. The product works exactly as advertised.,0.0,Neutral
+R0188,25-34,Male,West,Healthcare,Standard,8,Passive,3,4,4,Yes,Works fine for our needs. A few minor improvements would make it excellent.,0.7783,Positive
+R0189,25-34,Female,South,Retail,Basic,5,Detractor,2,1,2,No,Poor communication from the team. We are left waiting on critical updates.,-0.6597,Negative
+R0190,18-24,Male,West,Retail,Standard,7,Passive,4,3,4,Yes,"Functional and reliable, though the interface could be more intuitive.",0.0,Neutral
+R0191,35-44,Female,Northeast,Retail,Standard,8,Passive,3,4,3,Yes,Meets basic requirements but lacks some advanced features we expected.,0.3612,Positive
+R0192,25-34,Female,Northeast,Healthcare,Premium,6,Detractor,1,2,1,Yes,Not what we expected based on the sales pitch. Feels like bait and switch.,0.3612,Positive
+R0193,18-24,Female,Northeast,Finance,Basic,9,Promoter,5,4,4,Yes,Consistently delivers on its promises. Very happy with the overall experience.,0.7645,Positive
+R0194,25-34,Female,Midwest,Finance,Standard,3,Detractor,3,2,1,No,Not what we expected based on the sales pitch. Feels like bait and switch.,0.3612,Positive
+R0195,45-54,Female,South,Healthcare,Basic,10,Promoter,4,5,4,Yes,Best product in this category. Exceeded my expectations in every way.,0.6369,Positive
+R0196,25-34,Female,Northeast,Finance,Standard,7,Passive,3,4,3,Yes,Okay experience overall. Customer service could be faster.,0.2263,Positive
+R0197,25-34,Female,Northeast,Healthcare,Premium,9,Promoter,5,5,4,Yes,Best product in this category. Exceeded my expectations in every way.,0.6369,Positive
+R0198,35-44,Female,Midwest,Healthcare,Premium,9,Promoter,5,5,4,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.,0.2415,Positive
+R0199,45-54,Female,Midwest,Finance,Standard,10,Promoter,5,5,4,Yes,Very impressed with the product performance. Highly satisfied overall.,0.7569,Positive
+R0200,18-24,Female,Northeast,Retail,Standard,7,Passive,4,4,4,Yes,"Product is decent and does what it needs to, but nothing remarkable.",-0.5975,Negative
+R0201,25-34,Female,West,Retail,Premium,10,Promoter,5,5,4,Yes,Very impressed with the product performance. Highly satisfied overall.,0.7569,Positive
+R0202,35-44,Female,West,Healthcare,Standard,8,Passive,3,3,3,Yes,Solid product with room for improvement in reporting and analytics features.,0.5574,Positive
+R0203,25-34,Non-binary / Prefer not to say,West,Healthcare,Standard,9,Promoter,5,5,5,Yes,The support team is amazing. Any issue was resolved within the same day.,0.802,Positive
+R0204,55+,Male,South,Retail,Basic,6,Detractor,2,3,3,Yes,Not what we expected based on the sales pitch. Feels like bait and switch.,0.3612,Positive
+R0205,45-54,Male,West,Retail,Premium,7,Passive,4,4,3,Yes,Support is helpful but response times could be improved.,0.7845,Positive
+R0206,35-44,Female,West,Healthcare,Premium,10,Promoter,5,5,4,Yes,Incredibly smooth experience. The product works exactly as advertised.,0.0,Neutral
+R0207,18-24,Female,Northeast,Healthcare,Basic,8,Passive,4,3,4,Yes,Adequate for current needs but we may explore alternatives as we scale.,0.1154,Positive
+R0208,45-54,Male,South,Healthcare,Standard,7,Passive,3,3,3,Yes,Works fine for our needs. A few minor improvements would make it excellent.,0.7783,Positive
+R0209,35-44,Female,Midwest,Finance,Premium,8,Passive,3,4,3,Yes,Solid product with room for improvement in reporting and analytics features.,0.5574,Positive
+R0210,35-44,Male,Northeast,Retail,Basic,6,Detractor,2,1,3,No,Significant downtime issues have impacted our operations multiple times.,0.2023,Positive
+R0211,55+,Female,West,Retail,Premium,8,Passive,3,4,4,Yes,Average experience — the product is good but onboarding was slow.,0.2382,Positive
+R0212,25-34,Female,Midwest,Finance,Standard,10,Promoter,5,4,4,Yes,Product reliability is outstanding. Zero issues after months of use.,0.6124,Positive
+R0213,55+,Non-binary / Prefer not to say,South,Finance,Standard,7,Passive,4,4,3,Yes,Works fine for our needs. A few minor improvements would make it excellent.,0.7783,Positive
+R0214,45-54,Male,Northeast,Finance,Basic,3,Detractor,2,1,2,Yes,Too many bugs and technical issues. Very frustrating to use on a daily basis.,-0.4927,Negative
+R0215,25-34,Male,Northeast,Healthcare,Premium,9,Promoter,5,5,4,Yes,Best product in this category. Exceeded my expectations in every way.,0.6369,Positive
+R0216,35-44,Male,South,Healthcare,Premium,5,Detractor,1,2,1,Yes,Multiple unresolved issues over several months. Very poor responsiveness.,-0.5256,Negative
+R0217,45-54,Male,Midwest,Retail,Premium,8,Passive,4,4,3,Yes,Okay experience overall. Customer service could be faster.,0.2263,Positive
+R0218,35-44,Female,Northeast,Retail,Basic,9,Promoter,5,5,4,Yes,Impressed by how quickly new features are rolled out. Keeps getting better.,0.7184,Positive
+R0219,55+,Female,South,Finance,Basic,9,Promoter,5,4,4,Yes,Great value for the price. Consistent quality and very easy to use.,0.8655,Positive
+R0220,25-34,Male,Northeast,Retail,Standard,8,Passive,4,4,3,Yes,Support is helpful but response times could be improved.,0.7845,Positive
+R0221,18-24,Non-binary / Prefer not to say,West,Retail,Premium,10,Promoter,4,5,5,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.,0.802,Positive
+R0222,25-34,Male,South,Finance,Basic,10,Promoter,5,5,5,Yes,"Excellent product quality, highly recommend to anyone looking for reliability.",0.7574,Positive
+R0223,45-54,Male,Northeast,Finance,Standard,10,Promoter,4,4,4,Yes,Great value for the price. Consistent quality and very easy to use.,0.8655,Positive
+R0224,35-44,Male,West,Healthcare,Basic,2,Detractor,2,2,2,Yes,Product quality is disappointing. Not worth the price we are paying.,-0.5948,Negative
+R0225,55+,Non-binary / Prefer not to say,West,Retail,Standard,8,Passive,3,3,3,Yes,Does the job well enough. Not exceptional but not disappointing either.,0.6584,Positive
+R0226,35-44,Male,Midwest,Finance,Basic,8,Passive,3,4,4,Yes,"Product is decent and does what it needs to, but nothing remarkable.",-0.5975,Negative
+R0227,45-54,Female,Northeast,Healthcare,Standard,8,Passive,3,4,4,Yes,Support is helpful but response times could be improved.,0.7845,Positive
+R0228,18-24,Female,South,Finance,Standard,8,Passive,4,3,3,Yes,"Product is decent and does what it needs to, but nothing remarkable.",-0.5975,Negative
+R0229,45-54,Male,South,Finance,Basic,2,Detractor,3,3,2,Yes,Very disappointed. The product does not deliver on what was promised.,-0.2247,Negative
+R0230,55+,Female,South,Retail,Premium,3,Detractor,2,3,1,No,Significant downtime issues have impacted our operations multiple times.,0.2023,Positive
+R0231,45-54,Female,South,Finance,Standard,9,Promoter,4,5,4,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.,0.802,Positive
+R0232,45-54,Male,West,Retail,Basic,7,Passive,3,4,3,Yes,"Mostly positive experience, but pricing could be more competitive.",0.5844,Positive
+R0233,45-54,Male,Midwest,Retail,Basic,2,Detractor,1,1,1,No,Not satisfied with the overall experience. Expected much better for the cost.,0.1451,Positive
+R0234,45-54,Female,South,Healthcare,Basic,9,Promoter,4,4,5,Yes,Very impressed with the product performance. Highly satisfied overall.,0.7569,Positive
+R0235,35-44,Non-binary / Prefer not to say,South,Healthcare,Standard,8,Passive,4,4,3,Yes,Okay experience overall. Customer service could be faster.,0.2263,Positive
+R0236,35-44,Female,Northeast,Retail,Standard,8,Passive,4,4,3,Yes,Good product overall. The mobile experience needs more work though.,0.4404,Positive
+R0237,55+,Male,South,Retail,Basic,9,Promoter,5,5,4,Yes,Great value for the price. Consistent quality and very easy to use.,0.8655,Positive
+R0238,55+,Female,Northeast,Healthcare,Standard,7,Passive,3,4,3,Yes,Works fine for our needs. A few minor improvements would make it excellent.,0.7783,Positive
+R0239,18-24,Female,Midwest,Finance,Basic,7,Passive,4,4,4,Yes,Does the job well enough. Not exceptional but not disappointing either.,0.6584,Positive
+R0240,55+,Non-binary / Prefer not to say,West,Retail,Basic,0,Detractor,2,2,2,No,Pricing increased with no improvement in product or service quality.,-0.0976,Negative
+R0241,45-54,Male,Northeast,Healthcare,Standard,9,Promoter,5,4,5,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.,0.2415,Positive
+R0242,45-54,Female,Midwest,Healthcare,Premium,9,Promoter,4,4,5,Yes,Very impressed with the product performance. Highly satisfied overall.,0.7569,Positive
+R0243,35-44,Male,Northeast,Retail,Standard,7,Passive,4,4,3,Yes,Support is helpful but response times could be improved.,0.7845,Positive
+R0244,25-34,Male,South,Finance,Basic,9,Promoter,5,4,5,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.,0.802,Positive
+R0245,55+,Male,Midwest,Retail,Standard,10,Promoter,5,5,5,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.,0.2415,Positive
+R0246,35-44,Male,Midwest,Retail,Standard,2,Detractor,2,1,1,No,Terrible onboarding experience. We were left with very little guidance.,-0.4767,Negative
+R0247,55+,Male,Northeast,Healthcare,Standard,5,Detractor,1,1,2,No,The interface is confusing and support documentation is outdated.,0.2023,Positive
+R0248,25-34,Female,South,Retail,Basic,2,Detractor,3,1,3,No,Product quality is disappointing. Not worth the price we are paying.,-0.5948,Negative
+R0249,55+,Female,West,Retail,Premium,9,Promoter,4,5,5,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.,0.8885,Positive
+R0250,35-44,Male,Northeast,Retail,Standard,9,Promoter,4,4,5,Yes,Consistently delivers on its promises. Very happy with the overall experience.,0.7645,Positive
+R0251,45-54,Female,Northeast,Healthcare,Standard,6,Detractor,3,1,2,No,Not reliable enough for our business needs. Exploring other options now.,0.0,Neutral
+R0252,35-44,Male,South,Healthcare,Standard,9,Promoter,4,5,4,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.,0.2415,Positive
+R0253,25-34,Female,Midwest,Finance,Basic,8,Passive,4,4,4,Yes,Meets basic requirements but lacks some advanced features we expected.,0.3612,Positive
+R0254,18-24,Male,South,Finance,Basic,4,Detractor,2,2,1,No,Not what we expected based on the sales pitch. Feels like bait and switch.,0.3612,Positive
+R0255,45-54,Female,West,Healthcare,Standard,3,Detractor,2,3,3,No,Not what we expected based on the sales pitch. Feels like bait and switch.,0.3612,Positive
+R0256,18-24,Male,West,Healthcare,Standard,10,Promoter,5,4,4,Yes,Brilliant product backed by a genuinely helpful support team.,0.8555,Positive
+R0257,35-44,Female,South,Healthcare,Standard,8,Passive,3,4,3,Yes,Reasonable quality for the price. Setup took longer than expected.,0.0,Neutral
+R0258,35-44,Male,Midwest,Healthcare,Basic,9,Promoter,5,4,5,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.,0.802,Positive
+R0259,25-34,Male,South,Finance,Premium,4,Detractor,2,2,3,Yes,Would not recommend. The product lacks key features competitors already offer.,-0.2755,Negative
+R0260,25-34,Male,Northeast,Finance,Standard,10,Promoter,5,4,5,Yes,"Excellent product quality, highly recommend to anyone looking for reliability.",0.7574,Positive
+R0261,18-24,Female,Northeast,Finance,Standard,9,Promoter,4,5,4,Yes,Incredibly smooth experience. The product works exactly as advertised.,0.0,Neutral
+R0262,55+,Female,West,Healthcare,Premium,9,Promoter,4,5,5,Yes,Brilliant product backed by a genuinely helpful support team.,0.8555,Positive
+R0263,18-24,Female,South,Retail,Standard,9,Promoter,5,5,4,Yes,Brilliant product backed by a genuinely helpful support team.,0.8555,Positive
+R0264,35-44,Female,South,Healthcare,Basic,8,Passive,3,3,3,Yes,Average experience — the product is good but onboarding was slow.,0.2382,Positive
+R0265,25-34,Male,West,Healthcare,Premium,9,Promoter,5,5,5,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.,0.802,Positive
+R0266,25-34,Male,West,Finance,Standard,3,Detractor,2,1,1,No,Very disappointed. The product does not deliver on what was promised.,-0.2247,Negative
+R0267,35-44,Female,Northeast,Retail,Premium,8,Passive,3,3,3,Yes,Solid product with room for improvement in reporting and analytics features.,0.5574,Positive
+R0268,35-44,Male,South,Healthcare,Basic,7,Passive,3,4,3,Yes,"Product is decent and does what it needs to, but nothing remarkable.",-0.5975,Negative
+R0269,25-34,Female,West,Finance,Premium,7,Passive,4,3,4,Yes,Works as expected. Would like to see better integration options in the future.,0.6597,Positive
+R0270,35-44,Male,Midwest,Retail,Basic,9,Promoter,4,5,4,Yes,The support team is amazing. Any issue was resolved within the same day.,0.802,Positive
+R0271,55+,Female,Midwest,Finance,Standard,0,Detractor,2,2,2,Yes,The product crashes frequently and support has not addressed the root cause.,0.4019,Positive
+R0272,55+,Female,Midwest,Healthcare,Standard,5,Detractor,1,1,2,No,Product quality is disappointing. Not worth the price we are paying.,-0.5948,Negative
+R0273,55+,Male,South,Finance,Premium,9,Promoter,4,5,5,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.,0.2415,Positive
+R0274,25-34,Female,West,Healthcare,Basic,7,Passive,3,3,4,Yes,Good product overall. The mobile experience needs more work though.,0.4404,Positive
+R0275,55+,Male,West,Finance,Basic,0,Detractor,2,2,1,No,Would not recommend. The product lacks key features competitors already offer.,-0.2755,Negative
+R0276,55+,Male,South,Finance,Standard,9,Promoter,5,5,5,Yes,Great value for the price. Consistent quality and very easy to use.,0.8655,Positive
+R0277,25-34,Male,West,Healthcare,Standard,9,Promoter,5,5,4,Yes,Consistently delivers on its promises. Very happy with the overall experience.,0.7645,Positive
+R0278,25-34,Female,Northeast,Retail,Standard,8,Passive,3,4,3,Yes,Adequate for current needs but we may explore alternatives as we scale.,0.1154,Positive
+R0279,25-34,Male,Northeast,Finance,Standard,10,Promoter,5,5,4,Yes,Very impressed with the product performance. Highly satisfied overall.,0.7569,Positive
+R0280,45-54,Male,Northeast,Finance,Standard,8,Passive,4,3,4,Yes,Support is helpful but response times could be improved.,0.7845,Positive
+R0281,25-34,Male,Northeast,Retail,Standard,10,Promoter,4,5,5,Yes,Incredibly smooth experience. The product works exactly as advertised.,0.0,Neutral
+R0282,35-44,Female,West,Finance,Premium,9,Promoter,5,5,5,Yes,Exceptional service quality. The team went above and beyond every time.,0.0,Neutral
+R0283,25-34,Male,Midwest,Healthcare,Standard,7,Passive,4,4,3,Yes,"Product is decent and does what it needs to, but nothing remarkable.",-0.5975,Negative
+R0284,55+,Male,Northeast,Finance,Premium,8,Passive,4,4,4,Yes,Good product overall. The mobile experience needs more work though.,0.4404,Positive
+R0285,25-34,Female,Northeast,Healthcare,Premium,1,Detractor,2,2,1,Yes,Too many bugs and technical issues. Very frustrating to use on a daily basis.,-0.4927,Negative
+R0286,55+,Male,West,Finance,Premium,6,Detractor,1,2,1,No,Not what we expected based on the sales pitch. Feels like bait and switch.,0.3612,Positive
+R0287,35-44,Female,South,Finance,Basic,8,Passive,4,4,3,Yes,Solid product with room for improvement in reporting and analytics features.,0.5574,Positive
+R0288,18-24,Male,South,Healthcare,Standard,10,Promoter,5,5,5,Yes,Brilliant product backed by a genuinely helpful support team.,0.8555,Positive
+R0289,55+,Male,South,Finance,Premium,9,Promoter,5,5,5,Yes,Incredibly smooth experience. The product works exactly as advertised.,0.0,Neutral
+R0290,25-34,Female,West,Retail,Standard,7,Passive,3,3,4,Yes,Okay experience overall. Customer service could be faster.,0.2263,Positive
+R0291,35-44,Female,West,Finance,Basic,8,Passive,3,4,3,Yes,"Mostly positive experience, but pricing could be more competitive.",0.5844,Positive
+R0292,55+,Female,South,Healthcare,Standard,8,Passive,4,3,3,Yes,Okay experience overall. Customer service could be faster.,0.2263,Positive
+R0293,25-34,Female,Northeast,Finance,Premium,6,Detractor,1,3,1,No,The interface is confusing and support documentation is outdated.,0.2023,Positive
+R0294,18-24,Non-binary / Prefer not to say,Midwest,Retail,Premium,9,Promoter,5,5,5,Yes,Impressed by how quickly new features are rolled out. Keeps getting better.,0.7184,Positive
+R0295,35-44,Female,West,Finance,Standard,9,Promoter,4,5,4,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.,0.802,Positive
+R0296,45-54,Female,South,Retail,Standard,2,Detractor,1,3,1,No,Pricing increased with no improvement in product or service quality.,-0.0976,Negative
+R0297,45-54,Male,South,Healthcare,Standard,8,Passive,3,4,3,Yes,Works fine for our needs. A few minor improvements would make it excellent.,0.7783,Positive
+R0298,25-34,Male,South,Finance,Standard,10,Promoter,5,5,5,Yes,Consistently delivers on its promises. Very happy with the overall experience.,0.7645,Positive
+R0299,25-34,Male,Northeast,Healthcare,Standard,7,Passive,4,4,3,Yes,"Generally satisfied, but there are occasional bugs that need attention.",0.2263,Positive
+R0300,45-54,Female,Midwest,Finance,Premium,8,Passive,3,4,4,Yes,Solid product with room for improvement in reporting and analytics features.,0.5574,Positive
+R0301,35-44,Female,Northeast,Healthcare,Standard,9,Promoter,5,5,4,Yes,Consistently delivers on its promises. Very happy with the overall experience.,0.7645,Positive
+R0302,25-34,Female,South,Finance,Premium,9,Promoter,5,4,4,Yes,Incredibly smooth experience. The product works exactly as advertised.,0.0,Neutral
+R0303,45-54,Female,West,Healthcare,Basic,3,Detractor,2,2,1,No,Not satisfied with the overall experience. Expected much better for the cost.,0.1451,Positive
+R0304,18-24,Female,West,Healthcare,Premium,8,Passive,3,4,3,Yes,Solid product with room for improvement in reporting and analytics features.,0.5574,Positive
+R0305,18-24,Female,Midwest,Healthcare,Standard,7,Passive,3,3,4,Yes,Solid product with room for improvement in reporting and analytics features.,0.5574,Positive
+R0306,25-34,Male,Midwest,Retail,Standard,8,Passive,3,3,3,Yes,"Product is decent and does what it needs to, but nothing remarkable.",-0.5975,Negative
+R0307,25-34,Female,South,Healthcare,Standard,4,Detractor,1,3,1,No,Would not recommend. The product lacks key features competitors already offer.,-0.2755,Negative
+R0308,25-34,Male,South,Healthcare,Standard,8,Passive,4,4,3,Yes,Good product overall. The mobile experience needs more work though.,0.4404,Positive
+R0309,45-54,Male,South,Healthcare,Premium,5,Detractor,2,3,1,Yes,Too many bugs and technical issues. Very frustrating to use on a daily basis.,-0.4927,Negative
+R0310,35-44,Female,South,Healthcare,Standard,8,Passive,4,3,3,Yes,Solid product with room for improvement in reporting and analytics features.,0.5574,Positive
+R0311,55+,Female,West,Retail,Basic,9,Promoter,5,5,4,Yes,Brilliant product backed by a genuinely helpful support team.,0.8555,Positive
+R0312,25-34,Female,Midwest,Retail,Premium,10,Promoter,4,5,4,Yes,Very impressed with the product performance. Highly satisfied overall.,0.7569,Positive
+R0313,25-34,Male,West,Healthcare,Premium,10,Promoter,4,4,4,Yes,"Excellent product quality, highly recommend to anyone looking for reliability.",0.7574,Positive
+R0314,35-44,Female,Northeast,Finance,Standard,10,Promoter,5,5,4,Yes,Consistently delivers on its promises. Very happy with the overall experience.,0.7645,Positive
+R0315,35-44,Male,South,Retail,Basic,5,Detractor,3,2,1,No,Poor communication from the team. We are left waiting on critical updates.,-0.6597,Negative
+R0316,18-24,Male,South,Finance,Standard,6,Detractor,2,2,3,Yes,Customer support is slow and unhelpful. Issues take too long to resolve.,0.6486,Positive
+R0317,25-34,Male,South,Finance,Premium,6,Detractor,2,2,1,No,Product quality is disappointing. Not worth the price we are paying.,-0.5948,Negative
+R0318,25-34,Female,Midwest,Finance,Standard,10,Promoter,5,5,5,Yes,Great value for the price. Consistent quality and very easy to use.,0.8655,Positive
+R0319,45-54,Non-binary / Prefer not to say,Northeast,Healthcare,Premium,7,Passive,4,3,3,Yes,"Mostly positive experience, but pricing could be more competitive.",0.5844,Positive
+R0320,35-44,Male,Northeast,Healthcare,Premium,10,Promoter,5,4,5,Yes,"Excellent product quality, highly recommend to anyone looking for reliability.",0.7574,Positive
+R0321,25-34,Male,Northeast,Finance,Basic,7,Passive,4,4,3,Yes,Works fine for our needs. A few minor improvements would make it excellent.,0.7783,Positive
+R0322,35-44,Male,West,Healthcare,Standard,10,Promoter,5,5,4,Yes,Best product in this category. Exceeded my expectations in every way.,0.6369,Positive
+R0323,55+,Female,South,Healthcare,Standard,5,Detractor,2,2,2,No,Not satisfied with the overall experience. Expected much better for the cost.,0.1451,Positive
+R0324,45-54,Non-binary / Prefer not to say,South,Finance,Premium,8,Passive,3,3,3,Yes,Okay experience overall. Customer service could be faster.,0.2263,Positive
+R0325,35-44,Male,South,Retail,Basic,8,Passive,4,3,4,Yes,Adequate for current needs but we may explore alternatives as we scale.,0.1154,Positive
+R0326,45-54,Male,South,Healthcare,Standard,8,Passive,4,3,3,Yes,Solid product with room for improvement in reporting and analytics features.,0.5574,Positive
+R0327,45-54,Male,South,Retail,Premium,8,Passive,4,4,4,Yes,Does the job well enough. Not exceptional but not disappointing either.,0.6584,Positive
+R0328,25-34,Male,Northeast,Retail,Premium,8,Passive,4,3,3,Yes,"Functional and reliable, though the interface could be more intuitive.",0.0,Neutral
+R0329,35-44,Female,South,Finance,Basic,8,Passive,4,4,4,Yes,Works as expected. Would like to see better integration options in the future.,0.6597,Positive
+R0330,45-54,Male,West,Retail,Standard,10,Promoter,5,5,4,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.,0.2415,Positive
+R0331,18-24,Male,Midwest,Finance,Basic,10,Promoter,4,5,5,Yes,Best product in this category. Exceeded my expectations in every way.,0.6369,Positive
+R0332,55+,Female,Midwest,Finance,Standard,3,Detractor,1,1,1,Yes,Poor communication from the team. We are left waiting on critical updates.,-0.6597,Negative
+R0333,35-44,Female,West,Finance,Premium,9,Promoter,5,5,4,Yes,The support team is amazing. Any issue was resolved within the same day.,0.802,Positive
+R0334,45-54,Male,West,Healthcare,Premium,8,Passive,3,4,3,Yes,Does the job well enough. Not exceptional but not disappointing either.,0.6584,Positive
+R0335,25-34,Female,West,Retail,Premium,9,Promoter,5,5,5,Yes,Incredibly smooth experience. The product works exactly as advertised.,0.0,Neutral
+R0336,25-34,Male,Midwest,Healthcare,Standard,6,Detractor,3,2,2,No,Not reliable enough for our business needs. Exploring other options now.,0.0,Neutral
+R0337,25-34,Non-binary / Prefer not to say,South,Retail,Basic,7,Passive,4,4,3,Yes,Meets basic requirements but lacks some advanced features we expected.,0.3612,Positive
+R0338,55+,Female,South,Finance,Premium,4,Detractor,2,2,3,No,Poor communication from the team. We are left waiting on critical updates.,-0.6597,Negative
+R0339,25-34,Female,Midwest,Healthcare,Standard,9,Promoter,5,4,5,Yes,Impressed by how quickly new features are rolled out. Keeps getting better.,0.7184,Positive
+R0340,18-24,Male,Northeast,Retail,Standard,5,Detractor,1,2,1,No,Multiple unresolved issues over several months. Very poor responsiveness.,-0.5256,Negative
+R0341,55+,Male,Midwest,Finance,Standard,10,Promoter,5,5,5,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.,0.8885,Positive
+R0342,18-24,Female,Northeast,Finance,Standard,10,Promoter,5,5,5,Yes,Best product in this category. Exceeded my expectations in every way.,0.6369,Positive
+R0343,25-34,Male,West,Finance,Basic,10,Promoter,4,4,4,Yes,Product reliability is outstanding. Zero issues after months of use.,0.6124,Positive
+R0344,55+,Male,South,Retail,Basic,3,Detractor,1,1,1,No,The product crashes frequently and support has not addressed the root cause.,0.4019,Positive
+R0345,25-34,Male,Midwest,Healthcare,Standard,7,Passive,3,3,4,Yes,Adequate for current needs but we may explore alternatives as we scale.,0.1154,Positive
+R0346,18-24,Female,West,Retail,Standard,10,Promoter,5,5,4,Yes,Brilliant product backed by a genuinely helpful support team.,0.8555,Positive
+R0347,25-34,Female,South,Finance,Basic,5,Detractor,2,1,1,No,Pricing increased with no improvement in product or service quality.,-0.0976,Negative
+R0348,55+,Male,Northeast,Finance,Standard,7,Passive,3,4,3,Yes,Adequate for current needs but we may explore alternatives as we scale.,0.1154,Positive
+R0349,45-54,Female,South,Healthcare,Standard,5,Detractor,2,2,2,Yes,Product quality is disappointing. Not worth the price we are paying.,-0.5948,Negative
+R0350,35-44,Male,Midwest,Retail,Basic,10,Promoter,4,5,5,Yes,Very impressed with the product performance. Highly satisfied overall.,0.7569,Positive
+R0351,35-44,Male,Northeast,Healthcare,Premium,6,Detractor,3,3,1,No,Terrible onboarding experience. We were left with very little guidance.,-0.4767,Negative
+R0352,45-54,Non-binary / Prefer not to say,South,Healthcare,Standard,9,Promoter,5,4,5,Yes,Product reliability is outstanding. Zero issues after months of use.,0.6124,Positive
+R0353,35-44,Female,Northeast,Finance,Basic,9,Promoter,4,5,5,Yes,Brilliant product backed by a genuinely helpful support team.,0.8555,Positive
+R0354,25-34,Female,South,Finance,Standard,9,Promoter,4,5,5,Yes,Consistently delivers on its promises. Very happy with the overall experience.,0.7645,Positive
+R0355,35-44,Female,West,Retail,Premium,8,Passive,3,4,4,Yes,Works fine for our needs. A few minor improvements would make it excellent.,0.7783,Positive
+R0356,25-34,Female,Midwest,Healthcare,Premium,9,Promoter,5,5,4,Yes,"Excellent product quality, highly recommend to anyone looking for reliability.",0.7574,Positive
+R0357,18-24,Female,Midwest,Finance,Standard,9,Promoter,5,5,5,Yes,Great value for the price. Consistent quality and very easy to use.,0.8655,Positive
+R0358,55+,Female,South,Healthcare,Standard,7,Passive,4,4,3,Yes,"Mostly positive experience, but pricing could be more competitive.",0.5844,Positive
+R0359,25-34,Female,South,Finance,Basic,9,Promoter,5,5,4,Yes,The support team is amazing. Any issue was resolved within the same day.,0.802,Positive
+R0360,18-24,Female,Northeast,Healthcare,Basic,8,Passive,3,4,3,Yes,"Functional and reliable, though the interface could be more intuitive.",0.0,Neutral
+R0361,55+,Female,Midwest,Healthcare,Standard,7,Passive,3,4,3,Yes,"Generally satisfied, but there are occasional bugs that need attention.",0.2263,Positive
+R0362,45-54,Female,Northeast,Healthcare,Basic,8,Passive,4,4,4,Yes,Adequate for current needs but we may explore alternatives as we scale.,0.1154,Positive
+R0363,45-54,Female,Midwest,Healthcare,Basic,7,Passive,3,4,4,Yes,Reasonable quality for the price. Setup took longer than expected.,0.0,Neutral
+R0364,55+,Male,South,Finance,Standard,6,Detractor,2,2,1,Yes,Product quality is disappointing. Not worth the price we are paying.,-0.5948,Negative
+R0365,25-34,Male,South,Retail,Standard,6,Detractor,1,2,1,No,Significant downtime issues have impacted our operations multiple times.,0.2023,Positive
+R0366,35-44,Male,West,Retail,Basic,7,Passive,3,4,4,Yes,"Generally satisfied, but there are occasional bugs that need attention.",0.2263,Positive
+R0367,55+,Female,South,Retail,Premium,10,Promoter,5,4,5,Yes,Best product in this category. Exceeded my expectations in every way.,0.6369,Positive
+R0368,35-44,Male,Midwest,Retail,Basic,8,Passive,3,4,3,Yes,Works as expected. Would like to see better integration options in the future.,0.6597,Positive
+R0369,25-34,Male,Midwest,Finance,Premium,0,Detractor,2,2,1,No,Not reliable enough for our business needs. Exploring other options now.,0.0,Neutral
+R0370,25-34,Male,Northeast,Retail,Standard,10,Promoter,5,5,4,Yes,Seamless experience throughout. Would recommend to colleagues without hesitation.,0.5129,Positive
+R0371,25-34,Female,West,Retail,Premium,1,Detractor,2,1,2,No,Too many bugs and technical issues. Very frustrating to use on a daily basis.,-0.4927,Negative
+R0372,25-34,Female,Midwest,Retail,Premium,5,Detractor,2,3,3,No,Very disappointed. The product does not deliver on what was promised.,-0.2247,Negative
+R0373,45-54,Female,Northeast,Finance,Premium,10,Promoter,4,5,5,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.,0.802,Positive
+R0374,55+,Male,Northeast,Healthcare,Premium,10,Promoter,5,5,4,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.,0.2415,Positive
+R0375,45-54,Male,South,Retail,Premium,0,Detractor,1,2,3,No,Pricing increased with no improvement in product or service quality.,-0.0976,Negative
+R0376,35-44,Female,South,Healthcare,Standard,9,Promoter,4,5,5,Yes,Best product in this category. Exceeded my expectations in every way.,0.6369,Positive
+R0377,45-54,Female,South,Retail,Basic,9,Promoter,4,5,5,Yes,Exceptional service quality. The team went above and beyond every time.,0.0,Neutral
+R0378,35-44,Male,Northeast,Finance,Premium,0,Detractor,1,2,1,Yes,Not reliable enough for our business needs. Exploring other options now.,0.0,Neutral
+R0379,18-24,Male,West,Healthcare,Standard,10,Promoter,4,4,4,Yes,The support team is amazing. Any issue was resolved within the same day.,0.802,Positive
+R0380,45-54,Female,Northeast,Finance,Premium,7,Passive,3,3,4,Yes,Average experience — the product is good but onboarding was slow.,0.2382,Positive
+R0381,35-44,Male,South,Healthcare,Premium,10,Promoter,5,5,5,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.,0.8885,Positive
+R0382,25-34,Non-binary / Prefer not to say,Midwest,Healthcare,Basic,9,Promoter,5,4,5,Yes,Great value for the price. Consistent quality and very easy to use.,0.8655,Positive
+R0383,25-34,Female,West,Finance,Standard,10,Promoter,5,5,4,Yes,Product reliability is outstanding. Zero issues after months of use.,0.6124,Positive
+R0384,45-54,Female,South,Finance,Standard,8,Passive,3,4,4,Yes,Works as expected. Would like to see better integration options in the future.,0.6597,Positive
+R0385,45-54,Male,South,Finance,Premium,10,Promoter,5,5,5,Yes,The support team is amazing. Any issue was resolved within the same day.,0.802,Positive
+R0386,18-24,Female,South,Finance,Basic,10,Promoter,4,5,5,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.,0.8885,Positive
+R0387,35-44,Female,South,Finance,Standard,4,Detractor,1,3,1,No,Very disappointed. The product does not deliver on what was promised.,-0.2247,Negative
+R0388,45-54,Male,West,Finance,Basic,7,Passive,4,3,3,Yes,Meets basic requirements but lacks some advanced features we expected.,0.3612,Positive
+R0389,18-24,Male,West,Finance,Premium,9,Promoter,5,5,4,Yes,Seamless experience throughout. Would recommend to colleagues without hesitation.,0.5129,Positive
+R0390,35-44,Male,Northeast,Healthcare,Standard,7,Passive,3,4,3,Yes,Works as expected. Would like to see better integration options in the future.,0.6597,Positive
+R0391,18-24,Male,South,Retail,Premium,7,Passive,3,3,4,Yes,"Mostly positive experience, but pricing could be more competitive.",0.5844,Positive
+R0392,55+,Female,Midwest,Finance,Premium,7,Passive,4,3,3,Yes,Average experience — the product is good but onboarding was slow.,0.2382,Positive
+R0393,18-24,Male,West,Finance,Standard,0,Detractor,1,2,1,No,Would not recommend. The product lacks key features competitors already offer.,-0.2755,Negative
+R0394,35-44,Male,Midwest,Healthcare,Basic,10,Promoter,4,5,4,Yes,Seamless experience throughout. Would recommend to colleagues without hesitation.,0.5129,Positive
+R0395,18-24,Female,Midwest,Finance,Basic,9,Promoter,5,5,5,Yes,Great value for the price. Consistent quality and very easy to use.,0.8655,Positive
+R0396,55+,Male,Midwest,Retail,Premium,10,Promoter,5,5,4,Yes,Brilliant product backed by a genuinely helpful support team.,0.8555,Positive
+R0397,25-34,Female,Midwest,Finance,Basic,6,Detractor,2,2,2,No,Very disappointed. The product does not deliver on what was promised.,-0.2247,Negative
+R0398,18-24,Female,South,Finance,Premium,9,Promoter,4,4,5,Yes,Seamless experience throughout. Would recommend to colleagues without hesitation.,0.5129,Positive
+R0399,45-54,Male,South,Healthcare,Premium,5,Detractor,2,2,1,No,Not satisfied with the overall experience. Expected much better for the cost.,0.1451,Positive
+R0400,35-44,Non-binary / Prefer not to say,Northeast,Healthcare,Basic,9,Promoter,5,5,5,Yes,Great value for the price. Consistent quality and very easy to use.,0.8655,Positive
+R0401,25-34,Male,West,Healthcare,Basic,6,Detractor,2,3,1,No,Too many bugs and technical issues. Very frustrating to use on a daily basis.,-0.4927,Negative
+R0402,45-54,Male,West,Healthcare,Standard,10,Promoter,5,4,4,Yes,Seamless experience throughout. Would recommend to colleagues without hesitation.,0.5129,Positive
+R0403,18-24,Male,West,Healthcare,Standard,9,Promoter,4,4,5,Yes,Best product in this category. Exceeded my expectations in every way.,0.6369,Positive
+R0404,35-44,Male,West,Healthcare,Standard,3,Detractor,1,2,1,No,Pricing increased with no improvement in product or service quality.,-0.0976,Negative
+R0405,55+,Female,West,Healthcare,Standard,7,Passive,4,4,3,Yes,"Product is decent and does what it needs to, but nothing remarkable.",-0.5975,Negative
+R0406,25-34,Female,West,Healthcare,Standard,10,Promoter,5,4,4,Yes,Seamless experience throughout. Would recommend to colleagues without hesitation.,0.5129,Positive
+R0407,25-34,Female,Midwest,Retail,Standard,8,Passive,3,4,4,Yes,Works as expected. Would like to see better integration options in the future.,0.6597,Positive
+R0408,25-34,Male,Northeast,Healthcare,Basic,7,Passive,3,3,4,Yes,Okay experience overall. Customer service could be faster.,0.2263,Positive
+R0409,45-54,Female,South,Healthcare,Premium,10,Promoter,5,5,5,Yes,Great value for the price. Consistent quality and very easy to use.,0.8655,Positive
+R0410,45-54,Male,South,Finance,Basic,1,Detractor,2,3,3,No,Multiple unresolved issues over several months. Very poor responsiveness.,-0.5256,Negative
+R0411,35-44,Female,Northeast,Retail,Premium,9,Promoter,4,4,5,Yes,The support team is amazing. Any issue was resolved within the same day.,0.802,Positive
+R0412,45-54,Female,Midwest,Finance,Standard,10,Promoter,4,5,4,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.,0.2415,Positive
+R0413,18-24,Female,West,Finance,Basic,10,Promoter,5,5,5,Yes,Exceptional service quality. The team went above and beyond every time.,0.0,Neutral
+R0414,45-54,Male,Midwest,Healthcare,Standard,1,Detractor,3,1,1,No,Would not recommend. The product lacks key features competitors already offer.,-0.2755,Negative
+R0415,45-54,Female,Northeast,Retail,Premium,6,Detractor,2,1,1,No,Would not recommend. The product lacks key features competitors already offer.,-0.2755,Negative
+R0416,55+,Male,Midwest,Retail,Premium,7,Passive,3,4,3,Yes,Meets basic requirements but lacks some advanced features we expected.,0.3612,Positive
+R0417,18-24,Male,Midwest,Retail,Standard,8,Passive,3,4,3,Yes,Solid product with room for improvement in reporting and analytics features.,0.5574,Positive
+R0418,35-44,Male,South,Retail,Standard,10,Promoter,5,5,5,Yes,Brilliant product backed by a genuinely helpful support team.,0.8555,Positive
+R0419,45-54,Non-binary / Prefer not to say,Northeast,Finance,Basic,7,Passive,4,3,3,Yes,Support is helpful but response times could be improved.,0.7845,Positive
+R0420,45-54,Female,South,Retail,Standard,9,Promoter,5,5,5,Yes,Brilliant product backed by a genuinely helpful support team.,0.8555,Positive
+R0421,55+,Female,Northeast,Finance,Premium,9,Promoter,5,5,4,Yes,Incredibly smooth experience. The product works exactly as advertised.,0.0,Neutral
+R0422,25-34,Female,West,Healthcare,Premium,8,Passive,4,3,4,Yes,Solid product with room for improvement in reporting and analytics features.,0.5574,Positive
+R0423,25-34,Male,Northeast,Retail,Standard,7,Passive,4,3,4,Yes,Works fine for our needs. A few minor improvements would make it excellent.,0.7783,Positive
+R0424,25-34,Male,South,Healthcare,Premium,9,Promoter,5,5,4,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.,0.2415,Positive
+R0425,45-54,Female,West,Finance,Premium,9,Promoter,4,4,4,Yes,Great value for the price. Consistent quality and very easy to use.,0.8655,Positive
+R0426,45-54,Female,Northeast,Retail,Standard,8,Passive,3,3,3,Yes,Okay experience overall. Customer service could be faster.,0.2263,Positive
+R0427,25-34,Male,South,Finance,Standard,8,Passive,3,3,3,Yes,"Functional and reliable, though the interface could be more intuitive.",0.0,Neutral
+R0428,55+,Male,South,Healthcare,Premium,8,Passive,4,3,3,Yes,Support is helpful but response times could be improved.,0.7845,Positive
+R0429,45-54,Female,South,Healthcare,Standard,9,Promoter,5,4,4,Yes,Product reliability is outstanding. Zero issues after months of use.,0.6124,Positive
+R0430,45-54,Male,Midwest,Finance,Premium,9,Promoter,5,5,5,Yes,Very impressed with the product performance. Highly satisfied overall.,0.7569,Positive
+R0431,25-34,Male,South,Retail,Basic,9,Promoter,5,5,5,Yes,Great value for the price. Consistent quality and very easy to use.,0.8655,Positive
+R0432,25-34,Male,Midwest,Finance,Premium,7,Passive,4,4,3,Yes,"Mostly positive experience, but pricing could be more competitive.",0.5844,Positive
+R0433,35-44,Female,Midwest,Retail,Standard,7,Passive,4,3,3,Yes,Average experience — the product is good but onboarding was slow.,0.2382,Positive
+R0434,55+,Female,Northeast,Finance,Standard,10,Promoter,5,5,5,Yes,Brilliant product backed by a genuinely helpful support team.,0.8555,Positive
+R0435,45-54,Male,Northeast,Retail,Basic,6,Detractor,2,3,1,No,The product crashes frequently and support has not addressed the root cause.,0.4019,Positive
+R0436,45-54,Male,South,Finance,Standard,7,Passive,4,4,3,Yes,Support is helpful but response times could be improved.,0.7845,Positive
+R0437,25-34,Male,Northeast,Healthcare,Standard,4,Detractor,2,2,2,No,Terrible onboarding experience. We were left with very little guidance.,-0.4767,Negative
+R0438,55+,Female,South,Retail,Standard,5,Detractor,2,1,1,No,The interface is confusing and support documentation is outdated.,0.2023,Positive
+R0439,25-34,Female,South,Finance,Basic,0,Detractor,2,2,3,No,Significant downtime issues have impacted our operations multiple times.,0.2023,Positive
+R0440,35-44,Female,West,Finance,Standard,8,Passive,4,3,4,Yes,Average experience — the product is good but onboarding was slow.,0.2382,Positive
+R0441,55+,Male,Midwest,Healthcare,Premium,9,Promoter,5,5,4,Yes,Very impressed with the product performance. Highly satisfied overall.,0.7569,Positive
+R0442,55+,Male,West,Healthcare,Premium,6,Detractor,3,3,3,Yes,Not what we expected based on the sales pitch. Feels like bait and switch.,0.3612,Positive
+R0443,45-54,Female,Northeast,Retail,Premium,6,Detractor,3,1,1,No,The interface is confusing and support documentation is outdated.,0.2023,Positive
+R0444,25-34,Female,Midwest,Retail,Basic,7,Passive,3,4,4,Yes,Works as expected. Would like to see better integration options in the future.,0.6597,Positive
+R0445,45-54,Female,Northeast,Healthcare,Basic,8,Passive,4,3,3,Yes,Works fine for our needs. A few minor improvements would make it excellent.,0.7783,Positive
+R0446,35-44,Male,South,Healthcare,Basic,10,Promoter,5,5,4,Yes,Very impressed with the product performance. Highly satisfied overall.,0.7569,Positive
+R0447,45-54,Male,West,Retail,Standard,10,Promoter,5,5,4,Yes,Incredibly smooth experience. The product works exactly as advertised.,0.0,Neutral
+R0448,35-44,Female,Northeast,Healthcare,Basic,6,Detractor,1,2,3,Yes,Customer support is slow and unhelpful. Issues take too long to resolve.,0.6486,Positive
+R0449,45-54,Male,South,Retail,Premium,2,Detractor,2,2,2,No,Not what we expected based on the sales pitch. Feels like bait and switch.,0.3612,Positive
+R0450,35-44,Male,West,Finance,Basic,10,Promoter,5,5,4,Yes,Very impressed with the product performance. Highly satisfied overall.,0.7569,Positive
+R0451,18-24,Female,South,Retail,Premium,8,Passive,4,3,3,Yes,"Product is decent and does what it needs to, but nothing remarkable.",-0.5975,Negative
+R0452,35-44,Female,Midwest,Healthcare,Standard,1,Detractor,1,2,1,No,Would not recommend. The product lacks key features competitors already offer.,-0.2755,Negative
+R0453,45-54,Female,West,Finance,Standard,3,Detractor,3,2,1,No,Pricing increased with no improvement in product or service quality.,-0.0976,Negative
+R0454,35-44,Female,South,Healthcare,Standard,8,Passive,3,4,4,Yes,Okay experience overall. Customer service could be faster.,0.2263,Positive
+R0455,18-24,Male,South,Finance,Premium,10,Promoter,5,4,4,Yes,Very impressed with the product performance. Highly satisfied overall.,0.7569,Positive
+R0456,35-44,Female,South,Finance,Basic,8,Passive,3,4,3,Yes,Meets basic requirements but lacks some advanced features we expected.,0.3612,Positive
+R0457,25-34,Male,South,Healthcare,Basic,9,Promoter,5,4,4,Yes,Incredibly smooth experience. The product works exactly as advertised.,0.0,Neutral
+R0458,25-34,Non-binary / Prefer not to say,Midwest,Finance,Basic,10,Promoter,4,5,5,Yes,Seamless experience throughout. Would recommend to colleagues without hesitation.,0.5129,Positive
+R0459,35-44,Male,Northeast,Finance,Basic,5,Detractor,3,3,3,Yes,The product crashes frequently and support has not addressed the root cause.,0.4019,Positive
+R0460,18-24,Male,Northeast,Healthcare,Standard,10,Promoter,5,4,5,Yes,Impressed by how quickly new features are rolled out. Keeps getting better.,0.7184,Positive
+R0461,45-54,Female,South,Healthcare,Premium,7,Passive,3,4,3,Yes,Meets basic requirements but lacks some advanced features we expected.,0.3612,Positive
+R0462,25-34,Male,South,Healthcare,Standard,9,Promoter,5,5,4,Yes,Seamless experience throughout. Would recommend to colleagues without hesitation.,0.5129,Positive
+R0463,35-44,Female,South,Finance,Premium,10,Promoter,4,5,5,Yes,The support team is amazing. Any issue was resolved within the same day.,0.802,Positive
+R0464,25-34,Male,Midwest,Finance,Standard,10,Promoter,4,5,4,Yes,Very impressed with the product performance. Highly satisfied overall.,0.7569,Positive
+R0465,55+,Female,South,Healthcare,Premium,9,Promoter,5,5,4,Yes,Consistently delivers on its promises. Very happy with the overall experience.,0.7645,Positive
+R0466,55+,Female,Northeast,Finance,Basic,9,Promoter,5,4,4,Yes,Consistently delivers on its promises. Very happy with the overall experience.,0.7645,Positive
+R0467,25-34,Male,South,Finance,Basic,10,Promoter,5,5,5,Yes,The support team is amazing. Any issue was resolved within the same day.,0.802,Positive
+R0468,25-34,Male,Midwest,Healthcare,Standard,8,Passive,4,4,3,Yes,Works fine for our needs. A few minor improvements would make it excellent.,0.7783,Positive
+R0469,45-54,Male,Northeast,Finance,Premium,7,Passive,4,3,3,Yes,Meets basic requirements but lacks some advanced features we expected.,0.3612,Positive
+R0470,45-54,Female,Midwest,Finance,Basic,7,Passive,4,4,4,Yes,Good product overall. The mobile experience needs more work though.,0.4404,Positive
+R0471,35-44,Female,South,Retail,Premium,6,Detractor,3,1,1,No,Not what we expected based on the sales pitch. Feels like bait and switch.,0.3612,Positive
+R0472,25-34,Female,Northeast,Finance,Basic,8,Passive,3,4,3,Yes,Does the job well enough. Not exceptional but not disappointing either.,0.6584,Positive
+R0473,18-24,Male,Midwest,Finance,Standard,10,Promoter,4,5,4,Yes,Great value for the price. Consistent quality and very easy to use.,0.8655,Positive
+R0474,18-24,Male,South,Healthcare,Premium,0,Detractor,2,2,2,Yes,Poor communication from the team. We are left waiting on critical updates.,-0.6597,Negative
+R0475,35-44,Female,South,Finance,Standard,1,Detractor,1,2,2,No,Too many bugs and technical issues. Very frustrating to use on a daily basis.,-0.4927,Negative
+R0476,25-34,Male,West,Finance,Premium,7,Passive,3,3,4,Yes,"Functional and reliable, though the interface could be more intuitive.",0.0,Neutral
+R0477,45-54,Female,West,Finance,Standard,7,Passive,4,4,3,Yes,Average experience — the product is good but onboarding was slow.,0.2382,Positive
+R0478,35-44,Male,South,Finance,Standard,7,Passive,3,4,3,Yes,Average experience — the product is good but onboarding was slow.,0.2382,Positive
+R0479,25-34,Male,Midwest,Healthcare,Premium,2,Detractor,1,2,1,No,Significant downtime issues have impacted our operations multiple times.,0.2023,Positive
+R0480,25-34,Male,Northeast,Finance,Standard,10,Promoter,5,4,5,Yes,Product reliability is outstanding. Zero issues after months of use.,0.6124,Positive
+R0481,25-34,Male,Midwest,Healthcare,Standard,10,Promoter,4,5,4,Yes,The support team is amazing. Any issue was resolved within the same day.,0.802,Positive
+R0482,35-44,Male,Northeast,Retail,Standard,8,Passive,4,4,3,Yes,"Functional and reliable, though the interface could be more intuitive.",0.0,Neutral
+R0483,45-54,Male,South,Healthcare,Standard,7,Passive,4,4,4,Yes,"Mostly positive experience, but pricing could be more competitive.",0.5844,Positive
+R0484,55+,Male,Northeast,Healthcare,Standard,9,Promoter,5,5,4,Yes,The support team is amazing. Any issue was resolved within the same day.,0.802,Positive
+R0485,25-34,Male,South,Finance,Basic,6,Detractor,2,2,2,No,Pricing increased with no improvement in product or service quality.,-0.0976,Negative
+R0486,55+,Male,West,Healthcare,Premium,8,Passive,4,4,3,Yes,"Product is decent and does what it needs to, but nothing remarkable.",-0.5975,Negative
+R0487,35-44,Female,West,Healthcare,Premium,10,Promoter,4,4,4,Yes,Very impressed with the product performance. Highly satisfied overall.,0.7569,Positive
+R0488,25-34,Male,Midwest,Finance,Basic,8,Passive,3,4,3,Yes,Adequate for current needs but we may explore alternatives as we scale.,0.1154,Positive
+R0489,35-44,Female,South,Retail,Standard,7,Passive,4,3,4,Yes,"Functional and reliable, though the interface could be more intuitive.",0.0,Neutral
+R0490,25-34,Male,Northeast,Healthcare,Standard,9,Promoter,4,4,5,Yes,Product reliability is outstanding. Zero issues after months of use.,0.6124,Positive
+R0491,25-34,Non-binary / Prefer not to say,South,Healthcare,Standard,9,Promoter,5,5,4,Yes,Highly intuitive and easy to use. Our team adopted it with no friction at all.,0.2415,Positive
+R0492,25-34,Male,South,Finance,Standard,9,Promoter,5,4,4,Yes,Exceptional service quality. The team went above and beyond every time.,0.0,Neutral
+R0493,55+,Female,South,Finance,Standard,10,Promoter,4,4,5,Yes,Consistently delivers on its promises. Very happy with the overall experience.,0.7645,Positive
+R0494,25-34,Male,Northeast,Finance,Standard,10,Promoter,4,5,4,Yes,Fantastic experience from onboarding to ongoing support. Will definitely recommend.,0.8885,Positive
+R0495,25-34,Non-binary / Prefer not to say,West,Finance,Standard,9,Promoter,4,5,5,Yes,Impressed by how quickly new features are rolled out. Keeps getting better.,0.7184,Positive
+R0496,55+,Male,West,Healthcare,Premium,10,Promoter,4,5,4,Yes,Outstanding customer service — the team was responsive and resolved everything quickly.,0.802,Positive
+R0497,25-34,Female,West,Healthcare,Standard,7,Passive,3,4,3,Yes,"Mostly positive experience, but pricing could be more competitive.",0.5844,Positive
+R0498,55+,Female,West,Finance,Standard,9,Promoter,5,5,5,Yes,Consistently delivers on its promises. Very happy with the overall experience.,0.7645,Positive
+R0499,25-34,Male,South,Finance,Standard,9,Promoter,4,4,5,Yes,Incredibly smooth experience. The product works exactly as advertised.,0.0,Neutral
+R0500,35-44,Female,West,Retail,Standard,5,Detractor,1,2,2,Yes,Not satisfied with the overall experience. Expected much better for the cost.,0.1451,Positive
